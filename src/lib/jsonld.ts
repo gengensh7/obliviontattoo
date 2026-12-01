@@ -108,7 +108,7 @@ function courseProgramsJsonLd(locale: string, course: Course, t: (key: string) =
     url,
     name: t(`types.${key}.title`),
     description: t(`types.${key}.summary`),
-    inLanguage: locale,
+    inLanguage: course.key === 'tattoo' ? locale : 'ru',
     provider: { '@id': businessId },
     offers: { '@type': 'Offer', price, priceCurrency: 'EUR', url }
   }))

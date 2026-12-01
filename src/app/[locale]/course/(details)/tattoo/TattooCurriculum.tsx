@@ -1,27 +1,12 @@
-import type { ReactNode } from 'react'
 import { getTranslations } from 'next-intl/server'
 import type { AppLocale } from '@/i18n/routing'
 import { courseByKey } from '@/lib/courses'
 import type messages from '../../../../../../messages/ru.json'
+import { Chapter, List } from '../../ui/CurriculumChapter'
 
 type Guide = typeof messages.coursesPage.details.tattoo.guide
 const heading = 'text-3xl/tight font-bold tracking-tight text-balance sm:text-4xl/tight'
 const copy = 'leading-relaxed text-zinc-300'
-
-function Chapter({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <section className="container">
-      <div className="grid items-start gap-6 border-t border-zinc-800 py-10 sm:py-14 lg:grid-cols-3 lg:gap-12">
-        <h2 className={heading}>{title}</h2>
-        <div className="grid min-w-0 gap-5 lg:col-span-2">{children}</div>
-      </div>
-    </section>
-  )
-}
-
-function List({ items }: { items: string[] }) {
-  return <ul className="grid list-disc gap-x-10 gap-y-2 ps-5 text-zinc-200 marker:text-brand-red sm:grid-cols-2">{items.map(item => <li key={item}>{item}</li>)}</ul>
-}
 
 export async function TattooCurriculum({ locale }: { locale: AppLocale }) {
   const t = await getTranslations({ locale, namespace: 'coursesPage' })
@@ -69,7 +54,7 @@ export async function TattooCurriculum({ locale }: { locale: AppLocale }) {
             <ol className="divide-y divide-zinc-800 border-y border-zinc-800">
               {days.map((day, index) => (
                 <li key={day.title} className="grid gap-2 py-4 sm:grid-cols-4">
-                  <span className="font-semibold text-zinc-400">{t('details.tattoo.guide.day', { day: index + 1 })}</span>
+                  <span className="font-semibold text-zinc-400">{t('details.day', { day: index + 1 })}</span>
                   <div className="grid gap-1 sm:col-span-3"><h3 className="text-lg font-bold">{day.title}</h3><p className={copy}>{day.text}</p></div>
                 </li>
               ))}

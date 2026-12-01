@@ -10,10 +10,8 @@ import { buildCoursePageJsonLd } from '@/lib/jsonld'
 import { cn } from '@/lib/utils'
 import { PermanentHeroBackground, PiercingHeroBackground, TattooHeroBackground } from '@/shared/ServiceHeroBackgrounds'
 
-type ContentRow = { title: string; text: string }
 type CourseSectionProps = { course: Course; locale: AppLocale }
 
-const headingClass = 'text-3xl/tight font-bold tracking-tight text-balance text-white sm:text-4xl/tight lg:col-span-4'
 const courseHeroBackgrounds = {
   tattoo: { Background: TattooHeroBackground, surface: 'tattoo-hero bg-zinc-900' },
   permanent: { Background: PermanentHeroBackground, surface: 'bg-zinc-950' },
@@ -24,6 +22,7 @@ export async function CourseHero({ course, locale }: CourseSectionProps) {
   const t = await getTranslations({ locale, namespace: 'coursesPage' })
   const detail = `details.${course.key}` as const
   const { Background, surface } = courseHeroBackgrounds[course.key]
+  const fee = t('fee', { price: course.programs[0].price })
 
   return (
     <section aria-labelledby="course-title" className={cn('relative isolate grid min-h-screen overflow-hidden', surface)}>
@@ -49,27 +48,14 @@ export async function CourseHero({ course, locale }: CourseSectionProps) {
               {t(`${detail}.title`)}
             </h1>
             <p className="text-lg/relaxed text-zinc-300 lg:w-11/12">{t(`${detail}.lead`)}</p>
-            {course.key === 'tattoo' ? (
-              <>
-                <ul className="grid list-disc gap-x-8 gap-y-2 ps-5 text-sm/relaxed text-zinc-200 marker:text-brand-red sm:grid-cols-2">
-                  {(t.raw('details.tattoo.guide.benefits') as string[]).map(item => <li key={item}>{item}</li>)}
-                </ul>
-                <p className="text-xl font-semibold text-white">{t('details.tattoo.guide.from', { price: t('fee', { price: course.programs[0].price }) })}</p>
-              </>
-            ) : (
-              <dl className="flex w-full flex-wrap gap-x-10 gap-y-3 border-y border-zinc-800 py-4 lg:w-11/12">
-                <div className="grid gap-0.5">
-                  <dt className="text-sm text-zinc-400">{t('details.duration')}</dt>
-                  <dd className="text-xl font-semibold text-white tabular-nums">{t(course.programs[0].duration)}</dd>
-                </div>
-                <div className="grid gap-0.5">
-                  <dt className="text-sm text-zinc-400">{t('details.price')}</dt>
-                  <dd className="text-xl font-semibold text-white tabular-nums">{t('fee', { price: course.programs[0].price })}</dd>
-                </div>
-              </dl>
-            )}
+            <ul className="grid list-disc gap-x-8 gap-y-2 ps-5 text-sm/relaxed text-zinc-200 marker:text-brand-red sm:grid-cols-2">
+              {(t.raw(`${detail}.guide.benefits`) as string[]).map(item => <li key={item}>{item}</li>)}
+            </ul>
+            <p className="text-xl font-semibold text-white">
+              {t(course.key === 'tattoo' ? 'details.tattoo.guide.from' : `details.${course.key}.guide.price`, { price: fee })}
+            </p>
             <CtaLink href={CONTACT_TELEGRAM} data-gtm="telegram" data-gtm-course={course.tracking} target="_blank" rel="noopener noreferrer">
-              {t(course.key === 'tattoo' ? 'details.tattoo.guide.book' : 'cta')}
+              {t('details.book')}
             </CtaLink>
           </div>
 
@@ -84,55 +70,6 @@ export async function CourseHero({ course, locale }: CourseSectionProps) {
             />
           </div>
         </div>
-      </div>
-    </section>
-  )
-}
-
-export async function CourseOverview({ course, locale }: CourseSectionProps & { course: Exclude<Course, { key: 'tattoo' }> }) {
-  const t = await getTranslations({ locale, namespace: 'coursesPage' })
-  const facts = [
-    { title: t('details.format'), text: t(course.programs[0].schedule) },
-    { title: t('details.included'), text: t(course.supplies) },
-    { title: t('details.diploma'), text: t('certificateSection.certificates.description') }
-  ]
-
-  return (
-    <section aria-labelledby="course-overview-title" className="container">
-      <div className="grid gap-6 border-t border-zinc-800 py-10 sm:py-14 lg:grid-cols-12 lg:gap-x-10">
-        <div className="grid content-start gap-4 lg:col-span-4">
-          <h2 id="course-overview-title" className={headingClass}>{t('details.overview')}</h2>
-          <p className="leading-relaxed text-zinc-300">{t(`details.${course.key}.audience`)}</p>
-        </div>
-        <dl className="divide-y divide-zinc-700 rounded-xl border border-zinc-800 bg-zinc-900 px-4 sm:px-6 lg:col-span-8">
-          {facts.map(({ title, text }) => (
-            <div key={title} className="grid gap-1 py-4 sm:grid-cols-3 sm:items-baseline sm:gap-4">
-              <dt className="font-semibold text-white">{title}</dt>
-              <dd className="leading-relaxed text-zinc-300 sm:col-span-2">{text}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-    </section>
-  )
-}
-
-export function CourseProgram({ title, items }: { title: string; items: ContentRow[] }) {
-  return (
-    <section aria-labelledby="course-program-title" className="container">
-      <div className="grid gap-6 border-t border-zinc-800 py-10 sm:py-14 lg:grid-cols-12 lg:gap-x-10">
-        <h2 id="course-program-title" className={headingClass}>{title}</h2>
-        <ul className="divide-y divide-zinc-800 border-y border-zinc-800 lg:col-span-8">
-          {items.map(({ title, text }) => (
-            <li key={title} className="flex items-start gap-3 py-4 sm:py-5">
-              <span aria-hidden="true" className="flex h-7 shrink-0 items-center"><span className="size-1.5 rounded-full bg-brand-red" /></span>
-              <div className="grid gap-1.5">
-                <h3 className="text-lg font-semibold text-white">{title}</h3>
-                <p className="leading-relaxed text-zinc-300">{text}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   )

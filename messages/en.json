@@ -84,19 +84,19 @@
     },
     "permanentCourse": {
       "title": "Permanent Makeup Course in Chișinău | Oblivion Tattoo",
-      "description": "Take a seven-day permanent makeup course in Chișinău for €450. Learn colour theory and mapping, work on brows and lips, and practise eyeliner wing mapping."
+      "description": "Learn permanent makeup in Chișinău in five days for €450. Practise powder brows, watercolour lips and eyeliner on live models. Equipment and materials included."
     },
     "piercingCourse": {
       "title": "Piercing Course in Chișinău | Oblivion Tattoo",
-      "description": "Take a three-day piercing course in Chișinău for €300. Study anatomy, sterilisation and aftercare, then spend two days practising on models. Jewellery included."
+      "description": "Four days of one-to-one piercing training in Chișinău for €300. Learn the theory and practise on live models. Tools, jewellery and supplies are included."
     },
     "coursePageMetadata": {
       "title": "Tattoo & Permanent Makeup Courses in Chișinău | Oblivion Tattoo",
-      "description": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 7 days (€450) and piercing takes 3 days (€300). Practise on models.",
+      "description": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 5 days (€450) and piercing takes 4 days (€300). Practise on models.",
       "openGraphTitle": "Courses for Tattoo Artists and Permanent Makeup Masters | Oblivion Tattoo Academy",
-      "openGraphDescription": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 7 days (€450) and piercing takes 3 days (€300). Practise on models.",
+      "openGraphDescription": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 5 days (€450) and piercing takes 4 days (€300). Practise on models.",
       "twitterTitle": "Tattoo and Permanent Makeup Courses in Chișinău | Oblivion Tattoo",
-      "twitterDescription": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 7 days (€450) and piercing takes 3 days (€300). Practise on models."
+      "twitterDescription": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 5 days (€450) and piercing takes 4 days (€300). Practise on models."
     },
     "galleryPageMetadata": {
       "pageLabel": "Page {page}",
@@ -864,9 +864,8 @@
     },
     "fee": "€{price}",
     "longDuration": "7 days",
-    "shortDuration": "3 days",
-    "longSchedule": "1 day of theory and 6 days of practice on models",
-    "shortSchedule": "1 day of theory and 2 days of practice on models",
+    "shortDuration": "4 days",
+    "shortSchedule": "1 day of theory and 3 days of practice on live models",
     "materials": "Equipment and consumables included",
     "jewellery": "Tools and jewellery included",
     "booking": "To enrol, message the studio on Telegram with your course choice and preferred dates. The studio will arrange the schedule with you.",
@@ -878,7 +877,6 @@
         "title": "Basic tattoo artist course",
         "label": "Basic course",
         "summary": "Learn the core tattooing techniques from scratch in an intensive one-to-one course.",
-        "schedule": "1 day of theory and 4 days of practice on live models",
         "techniques": "Linework, solid fills, shading, whip shading and colour",
         "materials": "Equipment, supplies and models included",
         "support": "Studio diploma and support after the course",
@@ -892,15 +890,15 @@
         "extraPractice": "Extra practice on the techniques you find most challenging"
       },
       "permanent": {
-        "title": "Permanent makeup course",
-        "summary": "Techniques for brows, lips and eyeliner with guidance from an instructor.",
+        "title": "Basic permanent makeup course",
+        "summary": "One-to-one permanent makeup training for beginners.",
         "theory": "Colour theory, mapping and hygiene",
-        "text": "Study colour theory, mapping and hygiene. During supervised practice on models, apply these skills to brows, lips and eyeliner.",
+        "text": "You complete four procedures on live models with your instructor: two brow treatments, one lip treatment and one eyeliner treatment.",
         "link": "Explore permanent makeup at the studio"
       },
       "piercing": {
-        "title": "Piercing course",
-        "summary": "Piercing techniques with guidance from an instructor.",
+        "title": "Foundation piercing course",
+        "summary": "One-to-one piercing training for beginners.",
         "theory": "Anatomy, sterilisation and aftercare",
         "text": "Study the anatomy of the piercing site, instrument sterilisation and aftercare. Practise piercing on models with your instructor.",
         "link": "Explore piercing at the studio"
@@ -947,10 +945,8 @@
             "Support after the course"
           ],
           "from": "Tuition from {price}.",
-          "book": "Book your training",
           "programs": "Training programs",
           "language": "Dates are arranged individually. Lessons are taught in Russian.",
-          "day": "Day {day}",
           "format": {
             "title": "How training works",
             "paragraphs": [
@@ -1117,29 +1113,10 @@
       "permanent": {
         "title": "Permanent makeup course in Chișinău",
         "menu": "Permanent makeup course",
-        "lead": "Learn colour theory and how to map shapes. At Oblivion Tattoo, you’ll work on brows and lips on models and practise mapping eyeliner wings.",
-        "audience": "You can join with no previous experience. The course begins with the relationship between colour and shape, then moves into practical work with a permanent makeup artist.",
+        "lead": "Learn permanent makeup from scratch in one-to-one sessions with live models. Practise the basic techniques for brows, lips and eyeliner, build your first portfolio and gain the knowledge to keep developing as an artist.",
         "imageAlt": "Close-up of brows after permanent makeup",
         "contactTitle": "Book the permanent makeup course",
         "faqTitle": "Permanent makeup training questions",
-        "program": [
-          {
-            "title": "Colour theory, mapping and hygiene",
-            "text": "The theory session covers the fundamentals of colour, how to map shapes and hygiene."
-          },
-          {
-            "title": "Brows",
-            "text": "Work on brow shape on models under the guidance of an artist."
-          },
-          {
-            "title": "Lips",
-            "text": "Practise permanent lip makeup on models, applying what you learned about shape and colour."
-          },
-          {
-            "title": "Eyeliner wing mapping",
-            "text": "Practise mapping the shape of eyeliner wings during the practical sessions."
-          }
-        ],
         "faq": [
           {
             "question": "Can I join if I’ve never done permanent makeup?",
@@ -1151,7 +1128,7 @@
           },
           {
             "question": "Which areas will I work on with models?",
-            "answer": "You’ll work on brows and lips on models. Practical sessions also include mapping eyeliner wings."
+            "answer": "You complete four procedures on live models with your instructor: two brow treatments, one lip treatment and one eyeliner treatment."
           },
           {
             "question": "Are equipment and consumables provided?",
@@ -1161,54 +1138,508 @@
             "question": "How do I arrange training dates?",
             "answer": "Message the studio on Telegram with your preferred dates and say you’re interested in the permanent makeup course. The studio will arrange a schedule with you."
           }
-        ]
+        ],
+        "guide": {
+          "benefits": [
+            "Five days of one-to-one training",
+            "One theory day and four practice days",
+            "Permanent makeup for brows, lips and eyelids",
+            "Flexible scheduling",
+            "All materials, equipment and models included",
+            "Course workbook and certificates",
+            "Support after the course"
+          ],
+          "price": "Course fee: {price}.",
+          "cardItems": [
+            "Two brow treatments, one lip treatment and one eyeliner treatment",
+            "Basic powder brow technique",
+            "Colour theory and shape design",
+            "Equipment, consumables and models included",
+            "Course workbook and certificates",
+            "Support after training"
+          ],
+          "format": {
+            "title": "How the training works",
+            "paragraphs": [
+              "Each lesson is one to one. You have your instructor’s full attention throughout the day.",
+              "You begin with a detailed theory session, then work on live models under your instructor’s supervision.",
+              "We reserve a full day for each lesson so you can complete a procedure from start to finish, understand each stage and put what you learn into practice.",
+              "The length of each session depends on the procedure and your pace.",
+              "You agree on dates and times with the instructor. The days can be spaced out to fit around work or study.",
+              "All lessons are taught in Russian."
+            ]
+          },
+          "audience": {
+            "title": "Who the course is for",
+            "intro": "This basic course is designed for beginners who want to learn permanent makeup from scratch.",
+            "listIntro": "It suits people who:",
+            "items": [
+              "Have never used a permanent makeup machine",
+              "Have no experience in the beauty industry",
+              "Want to become a permanent makeup artist",
+              "Are considering a career change",
+              "Plan to work independently",
+              "Prefer individual tuition with hands-on practice on models"
+            ],
+            "after": [
+              "You can start without prior training or an art qualification. Your instructor explains each concept in sequence, starting with the basics.",
+              "The aim is to build a sound theoretical foundation, introduce the main techniques and give you your first experience of performing treatments."
+            ]
+          },
+          "theory": {
+            "title": "Theory",
+            "intro": "The first day is devoted to the knowledge you need to work safely as a permanent makeup artist.",
+            "listIntro": "The session covers:",
+            "items": [
+              "Skin structure and pigment placement",
+              "Characteristics of the skin around the brows, lips and eyes",
+              "Hygiene, disinfection and sterilisation",
+              "Sanitation standards and safety rules",
+              "Contraindications to permanent makeup",
+              "Possible complications and their causes",
+              "Preparing the workstation",
+              "Single-use supplies and protective barriers",
+              "Types of permanent makeup machines and their settings",
+              "Needle and cartridge types and their uses",
+              "Pigment types and properties",
+              "Colour theory and shade selection",
+              "How pigment colour changes after healing",
+              "Anaesthesia and precautions",
+              "Hand positioning and basic working principles",
+              "Brow architecture and symmetrical mapping",
+              "Basic powder brow shading",
+              "Mapping lips to their natural anatomy",
+              "Choosing eyeliner shapes for different eyes",
+              "How techniques vary by treatment area",
+              "Client consultations, preferences and design approval",
+              "Calculating treatment prices",
+              "Aftercare guidance",
+              "Healing stages and evaluating the result",
+              "Planning touch-ups",
+              "Handling client questions and complaints",
+              "Photographing results for your portfolio"
+            ],
+            "after": [
+              "You receive a workbook with course notes to refer to when you begin working independently."
+            ]
+          },
+          "schedule": {
+            "title": "Five-day course programme",
+            "days": [
+              {
+                "title": "Theory",
+                "paragraphs": [
+                  "Study the full treatment process, from equipment, materials, colour theory, hygiene and contraindications to consultations, preparation, mapping, pigment placement and healing."
+                ]
+              },
+              {
+                "title": "Powder brows",
+                "paragraphs": [
+                  "Your first practical session takes place on a live model.",
+                  "Study brow architecture, map the design to the proportions of the face, select a shade and practise basic powder shading.",
+                  "Your instructor demonstrates the main stages, explains their sequence and supervises your work."
+                ]
+              },
+              {
+                "title": "Brows: refining your technique",
+                "paragraphs": [
+                  "Complete a second powder brow treatment on a new model.",
+                  "Practise mapping, symmetry, pigment selection and even shading.",
+                  "Revisit difficulties from the first session, correct technical errors and spend extra time on the steps you find challenging."
+                ]
+              },
+              {
+                "title": "Watercolour lips",
+                "paragraphs": [
+                  "Map the lips to their natural anatomy, select a shade and learn the watercolour lip technique.",
+                  "Work on even pigment distribution and precise shaping for a natural result."
+                ]
+              },
+              {
+                "title": "Permanent eyeliner",
+                "paragraphs": [
+                  "Study eyelid skin, choose an eyeliner shape suited to the model’s eyes, draw a symmetrical design and carry out the procedure under direct supervision."
+                ]
+              }
+            ],
+            "outro": "You finish with experience of four procedures on live models and the first photographs for your portfolio."
+          },
+          "techniques": {
+            "title": "Techniques you will learn",
+            "zones": [
+              {
+                "title": "Powder brows",
+                "count": "Two practical treatments",
+                "items": [
+                  "Brow architecture and mapping",
+                  "Maintaining symmetry",
+                  "Selecting a pigment shade",
+                  "Basic powder shading",
+                  "Even pigment distribution",
+                  "Healing and touch-ups"
+                ]
+              },
+              {
+                "title": "Watercolour lips",
+                "count": "One practical treatment",
+                "items": [
+                  "Mapping to the natural lip shape",
+                  "Colour theory and shade selection",
+                  "Watercolour technique",
+                  "Even pigment distribution",
+                  "Healing and touch-ups"
+                ]
+              },
+              {
+                "title": "Permanent eyeliner",
+                "count": "One practical treatment",
+                "items": [
+                  "Eye anatomy and eyelid skin",
+                  "Choosing an eyeliner shape",
+                  "Drawing and agreeing on the design",
+                  "Permanent eyeliner fundamentals",
+                  "Aftercare and healing"
+                ]
+              }
+            ]
+          },
+          "practice": {
+            "title": "Practice on live models",
+            "intro": "Your instructor supervises every practical session. Working on real skin gives you experience with the treatment itself and with communicating with clients.",
+            "listIntro": "You work through each stage:",
+            "items": [
+              "Consulting the client",
+              "Choosing the shape and shade",
+              "Drawing and approving the design",
+              "Setting up the workstation",
+              "Preparing the skin",
+              "Performing the treatment",
+              "Completing the procedure",
+              "Photographing the result",
+              "Explaining aftercare to the client"
+            ],
+            "after": [
+              "The studio provides models as part of the course fee. You can also bring someone you know so you can follow healing and assess your work over time.",
+              "Your instructor supervises every procedure and takes your readiness and the model’s safety into account."
+            ]
+          },
+          "included": {
+            "title": "What the fee includes",
+            "intro": "You can begin without buying a machine, pigments or consumables.",
+            "listIntro": "During training you have access to:",
+            "items": [
+              "Professional permanent makeup machines",
+              "Needles and cartridges",
+              "Brow, lip and eyeliner pigments",
+              "Design and mapping materials",
+              "Single-use supplies",
+              "Disinfectants",
+              "Protective barrier materials",
+              "Models for practical sessions",
+              "A workbook with course notes",
+              "Printed certificates",
+              "Advice and support after training"
+            ],
+            "after": [
+              "Equipment, supplies and models are covered by the course fee.",
+              "If you already own a machine or other equipment, bring it along. Your instructor can walk you through the settings and advise you on its use."
+            ]
+          },
+          "certificates": {
+            "title": "Course materials and certificates",
+            "paragraphs": [
+              "You receive a workbook with detailed theory notes, recommendations and reference material for independent practice.",
+              "On completion you receive personalised printed certificates in Romanian and English for the instructor’s permanent makeup course and practical masterclass.",
+              "An additional certificate in another language is available on request.",
+              "The workbook and certificates are included in the course fee."
+            ]
+          },
+          "support": {
+            "title": "Support after the course",
+            "intro": "Your instructor stays in touch and can advise you on questions that come up as you begin working on your own.",
+            "listIntro": "You can ask for:",
+            "items": [
+              "Help choosing a permanent makeup machine",
+              "Advice on pigments and cartridges",
+              "Guidance on buying equipment and supplies",
+              "Details of trusted shops and manufacturers",
+              "Advice on permanent makeup techniques",
+              "Feedback on fresh and healed work",
+              "Help choosing shapes and shades",
+              "A review of technical errors and suggestions for improving your work"
+            ]
+          }
+        }
       },
       "piercing": {
         "title": "Piercing course in Chișinău",
         "menu": "Piercing course",
-        "lead": "Study piercing anatomy, instrument sterilisation and aftercare. Then practise piercing techniques on models with an Oblivion Tattoo piercer.",
-        "audience": "The course is open to beginners. You’ll learn about the piercing site and how instruments are prepared before moving on to practical sessions.",
+        "lead": "Learn piercing from scratch in one-to-one sessions with live models. Study common piercings, learn to choose suitable tools and jewellery, and put the theory into practice with your instructor.",
         "imageAlt": "Close-up of a nostril piercing with a clear crystal stud",
-        "contactTitle": "Book the piercing course",
+        "contactTitle": "Take your first step towards becoming a piercer",
         "faqTitle": "Piercing training questions",
-        "program": [
-          {
-            "title": "Anatomy of the piercing site",
-            "text": "Study the anatomy of the area to be pierced during the theory session."
-          },
-          {
-            "title": "Sterilisation and aftercare",
-            "text": "Learn about instrument sterilisation and caring for a piercing while it heals."
-          },
-          {
-            "title": "Piercing technique",
-            "text": "Practise the technique on models with guidance from a piercer."
-          }
-        ],
         "faq": [
           {
-            "question": "Do I need any piercing experience?",
-            "answer": "No. The course starts with theory and continues with supervised practice."
+            "question": "Can I take the course without experience?",
+            "answer": "Yes. You begin with theory and then perform piercings on live models under the instructor’s direct supervision."
           },
           {
-            "question": "Does the course cover instrument sterilisation?",
-            "answer": "Yes. The theory session covers instrument sterilisation and the anatomy of the piercing site."
+            "question": "Why might the course take five days instead of four?",
+            "answer": "The programme is designed for four days. If a model for a planned placement cannot attend, that session may move to an additional day so you can complete the programme."
           },
           {
-            "question": "Is piercing aftercare part of the syllabus?",
-            "answer": "Yes. The theory session covers caring for a piercing during healing."
-          },
-          {
-            "question": "How do practical sessions work?",
-            "answer": "You practise piercing techniques on models under the guidance of a piercer."
-          },
-          {
-            "question": "Should I bring my own instruments or jewellery?",
-            "answer": "The studio provides the instruments and jewellery you need for the practical sessions."
+            "question": "Do I need to buy my own tools and jewellery?",
+            "answer": "No. Tools, professional needles, cannulas, jewellery, supplies and models are provided for the lessons and included in the fee."
           }
         ],
-        "fallbackAlt": "Illustration of ear, nose and tongue piercings"
-      }
+        "fallbackAlt": "Illustration of ear, nose and tongue piercings",
+        "contactParagraphs": [
+          "Learn common placements from scratch, study the theory and gain your first practical experience on live models.",
+          "Train one-to-one on a flexible schedule with professional tools and ongoing support.",
+          "Contact me for a consultation and to arrange your course dates."
+        ],
+        "guide": {
+          "benefits": [
+            "4 days of one-to-one tuition",
+            "1 theory day and 3 practical days",
+            "Common piercing placements",
+            "Professional piercing needles and cannulas",
+            "Flexible lesson times",
+            "Tools, supplies, jewellery and models included",
+            "Course workbook and certificates",
+            "Support after the course"
+          ],
+          "price": "Course fee: {price}.",
+          "cardItems": [
+            "Common ear, face and body piercings",
+            "Professional piercing needles and cannulas",
+            "Choosing suitable jewellery",
+            "Hygiene, disinfection and sterilisation",
+            "Tools, supplies, jewellery and models included",
+            "Course workbook and printed certificates",
+            "Support after the course"
+          ],
+          "format": {
+            "title": "How the training works",
+            "paragraphs": [
+              "You train individually. The instructor works with you alone throughout each session.",
+              "After a detailed theory lesson, you perform piercings on live models under the instructor’s direct supervision.",
+              "Each session allows time to study the planned placements, carry out the procedures and discuss questions.",
+              "You agree on lesson dates and times with the instructor. The days can be spaced out to fit around work or study.",
+              "The programme lasts four days. If a model for a particular piercing cannot attend as scheduled, a fifth day may be needed.",
+              "All lessons are taught in Russian."
+            ]
+          },
+          "audience": {
+            "title": "Who the course is for",
+            "intro": "The foundation course is designed for beginners who want to learn a new profession from scratch.",
+            "listIntro": "The course suits you if you:",
+            "items": [
+              "Have never studied piercing",
+              "Have no experience performing piercings",
+              "Want to work as a professional piercer",
+              "Are considering a career change",
+              "Want both theory and practical experience",
+              "Prefer individual tuition with live models"
+            ],
+            "after": [
+              "You can start without prior training. Each topic builds on the previous one.",
+              "The aim is to build a foundation in theory, introduce different placements and give you your first hands-on experience."
+            ]
+          },
+          "theory": {
+            "title": "Theory",
+            "intro": "The first day is devoted to the knowledge you need to perform piercings safely.",
+            "listIntro": "The theory session covers:",
+            "items": [
+              "Basic anatomy and the characteristics of each piercing site",
+              "Types of piercing and their differences",
+              "Hygiene, disinfection and sterilisation",
+              "Hygiene standards and safety rules",
+              "Asepsis and antisepsis",
+              "Contraindications to piercing",
+              "Possible complications and their causes",
+              "Setting up the workstation for a procedure",
+              "Single-use supplies and barrier protection",
+              "Professional piercing needles and their uses",
+              "Cannula types and uses",
+              "Choosing tools for different placements",
+              "Types of piercing jewellery",
+              "Jewellery materials",
+              "Choosing the size, gauge and shape of initial jewellery",
+              "Matching jewellery to each placement",
+              "Assessing individual anatomy",
+              "Marking and agreeing on the placement",
+              "Principles of piercing",
+              "Fitting jewellery",
+              "Healing times and stages for different placements",
+              "Piercing aftercare",
+              "Changing jewellery and downsizing once the initial swelling subsides",
+              "Causes of inflammation, migration and rejection",
+              "Recognising complications that require medical attention",
+              "Client consultations and communication",
+              "Pricing procedures",
+              "Handling client questions and complaints",
+              "Photographing work for a portfolio"
+            ],
+            "after": [
+              "You receive a workbook with the theory notes to refer to after the course."
+            ]
+          },
+          "schedule": {
+            "title": "Four-day programme",
+            "days": [
+              {
+                "title": "Theory",
+                "paragraphs": [
+                  "Study anatomy, placements, tools, needles, cannulas and jewellery, along with hygiene standards, sterilisation, contraindications, healing and aftercare.",
+                  "Get to know the instruments and supplies and review the sequence of a procedure."
+                ]
+              },
+              {
+                "title": "Practice on live models",
+                "paragraphs": [
+                  "Perform your first piercings under direct supervision.",
+                  "Assess the model’s anatomy, choose jewellery, mark the placement and carry out the piercing.",
+                  "The instructor demonstrates each main stage, explains the sequence and supervises your work."
+                ]
+              },
+              {
+                "title": "Practice on live models",
+                "paragraphs": [
+                  "Continue exploring different placements.",
+                  "Work on different anatomical sites with professional needles and cannulas. Practise selecting tools and jewellery and performing piercings.",
+                  "Review technical mistakes and discuss any difficulties."
+                ]
+              },
+              {
+                "title": "Practice and consolidation",
+                "paragraphs": [
+                  "Complete the remaining planned placements on live models.",
+                  "Revisit what you have learned, repeat placements when models are available and discuss your own questions."
+                ]
+              }
+            ],
+            "outro": "The order of practical work depends on model availability and each model’s anatomy."
+          },
+          "techniques": {
+            "title": "Piercing placements covered",
+            "zones": [
+              {
+                "title": "Ear piercings",
+                "items": [
+                  "Lobe",
+                  "Helix",
+                  "Flat",
+                  "Conch",
+                  "Tragus",
+                  "Rook",
+                  "Daith"
+                ]
+              },
+              {
+                "title": "Facial piercings",
+                "items": [
+                  "Eyebrow",
+                  "Nostril",
+                  "Lip"
+                ]
+              },
+              {
+                "title": "Oral piercings",
+                "items": [
+                  "Tongue"
+                ]
+              },
+              {
+                "title": "Body piercings",
+                "items": [
+                  "Navel"
+                ]
+              }
+            ],
+            "after": [
+              "Where possible, you can repeat a placement to build experience.",
+              "For each site, you study anatomy, tool and jewellery selection, technique, healing times and aftercare."
+            ]
+          },
+          "practice": {
+            "title": "Practice on live models",
+            "intro": "The instructor directly supervises all practical work on live models. You encounter differences in anatomy, gain hands-on experience and learn to communicate with clients.",
+            "listIntro": "You work through each stage:",
+            "items": [
+              "Consult the client",
+              "Assess anatomy",
+              "Check for contraindications",
+              "Select jewellery",
+              "Prepare tools and supplies",
+              "Prepare the skin",
+              "Mark and agree on the placement",
+              "Perform the piercing",
+              "Fit the jewellery",
+              "Complete the procedure",
+              "Photograph the result",
+              "Explain aftercare"
+            ],
+            "after": [
+              "The studio arranges models as part of the course fee.",
+              "You may bring your own models, such as friends, if you would like to follow their healing afterwards.",
+              "Each procedure takes account of your readiness, the model’s anatomy and their safety."
+            ]
+          },
+          "included": {
+            "title": "What the fee includes",
+            "intro": "You do not need to buy tools, jewellery or supplies before the course.",
+            "listIntro": "The studio provides:",
+            "items": [
+              "Professional piercing instruments",
+              "Professional piercing needles",
+              "Cannulas",
+              "Initial piercing jewellery",
+              "Jewellery insertion tools",
+              "Marking materials",
+              "Single-use supplies",
+              "Disinfectants",
+              "Barrier protection materials",
+              "Models for practical sessions",
+              "Workbook with course notes",
+              "Personalised printed certificates",
+              "Consultation and support after training"
+            ],
+            "after": [
+              "There is no additional charge for tools, jewellery, supplies or models.",
+              "If you already own tools, bring them along. The instructor can explain what each one is for and how it is used."
+            ]
+          },
+          "certificates": {
+            "title": "Workbook and certificates",
+            "paragraphs": [
+              "Your workbook contains detailed theory notes and guidance for future independent practice.",
+              "On completion you receive personalised printed certificates in Romanian and English for the instructor’s course and practical piercing masterclass.",
+              "If you plan to work in another country, the Romanian certificate can be issued in another language on request.",
+              "The workbook and certificates are included in the fee."
+            ]
+          },
+          "support": {
+            "title": "Support after the course",
+            "intro": "Your instructor stays in touch. You can ask professional questions as you begin practising independently.",
+            "listIntro": "Support includes:",
+            "items": [
+              "Choosing professional piercing tools",
+              "Selecting needles and cannulas",
+              "Choosing jewellery",
+              "Buying consumables",
+              "Finding trusted shops and manufacturers",
+              "Discussing techniques for different placements",
+              "Feedback on completed work",
+              "Discussing the healing process",
+              "Reviewing technical mistakes and ways to improve your work"
+            ]
+          }
+        }
+      },
+      "book": "Book your training",
+      "day": "Day {day}"
     },
     "certificateSection": {
       "certificates": {
@@ -1236,7 +1667,7 @@
         },
         {
           "question": "How long is each course?",
-          "answer": "The basic tattoo course lasts 5 days and the extended course lasts 7. Permanent makeup takes 7 days and piercing takes 3. Each course starts with one day of theory."
+          "answer": "The basic tattoo course lasts 5 days and the extended course lasts 7. Permanent makeup takes 5 days and piercing takes 4. Each course starts with one day of theory."
         },
         {
           "question": "Are materials included?",
@@ -1256,6 +1687,7 @@
         }
       ]
     },
-    "basicDuration": "5 days"
+    "basicDuration": "5 days",
+    "basicSchedule": "1 day of theory and 4 days of practice on live models"
   }
 }

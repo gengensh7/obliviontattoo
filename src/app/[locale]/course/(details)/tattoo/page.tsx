@@ -27,7 +27,7 @@ export default async function TattooCoursePage({ params }: { params: Promise<{ l
           items={t.raw('details.tattoo.faq')}
           className="pb-14 lg:pb-20"
         />
-        <ContactsSection title={t('details.tattoo.guide.closing.title')} text={(t.raw('details.tattoo.guide.closing.paragraphs') as string[]).join(' ')} bookingLabel={t('details.tattoo.guide.book')} showNightSessions={false} />
+        <ContactsSection title={t('details.tattoo.guide.closing.title')} text={(t.raw('details.tattoo.guide.closing.paragraphs') as string[]).join(' ')} bookingLabel={t('details.book')} showNightSessions={false} />
       </div>
       <CourseStructuredData course={course} locale={locale} />
     </main>

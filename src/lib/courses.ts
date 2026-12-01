@@ -10,7 +10,7 @@ export const courseByKey = {
     image: '/images/homePage/hero-section/hero-1.webp',
     programs: [
       {
-        key: 'tattoo', price: 450, duration: 'basicDuration', schedule: 'types.tattoo.schedule'
+        key: 'tattoo', price: 450, duration: 'basicDuration', schedule: 'basicSchedule'
       },
       {
         key: 'tattooExtended', price: 550, duration: 'longDuration', schedule: 'types.tattooExtended.schedule'
@@ -23,7 +23,7 @@ export const courseByKey = {
     features: ['types.permanent.theory', 'materials'],
     image: '/images/permanentPage/permanent-brovi-kishinev.webp',
     programs: [{
-      key: 'permanent', price: 450, duration: 'longDuration', schedule: 'longSchedule'
+      key: 'permanent', price: 450, duration: 'basicDuration', schedule: 'basicSchedule'
     }]
   },
   piercing: {

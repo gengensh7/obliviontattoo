@@ -84,19 +84,19 @@
     },
     "permanentCourse": {
       "title": "Corso di trucco permanente a Chișinău | Oblivion Tattoo",
-      "description": "Corso di trucco permanente a Chișinău, sette giorni a 450 €. Teoria del colore, pratica su sopracciglia e labbra e disegno delle codine dell’eyeliner."
+      "description": "Corso individuale di trucco permanente a Chișinău: 5 giorni a 450 €. Teoria e quattro trattamenti su modelli: sopracciglia effetto polvere, labbra acquerello ed eyeliner."
     },
     "piercingCourse": {
       "title": "Corso di piercing a Chișinău | Oblivion Tattoo",
-      "description": "Corso di piercing a Chișinău, tre giorni a 300 €. Anatomia, sterilizzazione, cura e due giorni di pratica su modelli. Strumenti e gioielli inclusi."
+      "description": "Corso individuale di piercing a Chișinău, 4 giorni a 300 €. Un giorno di teoria e tre di pratica su modelli. Strumenti, gioielli e materiali inclusi."
     },
     "coursePageMetadata": {
       "title": "Corsi di tatuaggio e trucco permanente a Chișinău | Oblivion Tattoo",
-      "description": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 7 giorni (450 €) e piercing in 3 giorni (300 €), con pratica su modelli.",
+      "description": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 5 giorni (450 €) e piercing in 4 giorni (300 €), con pratica su modelli.",
       "openGraphTitle": "Corsi per tatuatori e specialisti di trucco permanente | Oblivion Tattoo Academy",
-      "openGraphDescription": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 7 giorni (450 €) e piercing in 3 giorni (300 €), con pratica su modelli.",
+      "openGraphDescription": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 5 giorni (450 €) e piercing in 4 giorni (300 €), con pratica su modelli.",
       "twitterTitle": "Corsi di tatuaggio e trucco permanente a Chișinău | Oblivion Tattoo",
-      "twitterDescription": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 7 giorni (450 €) e piercing in 3 giorni (300 €), con pratica su modelli."
+      "twitterDescription": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 5 giorni (450 €) e piercing in 4 giorni (300 €), con pratica su modelli."
     },
     "galleryPageMetadata": {
       "pageLabel": "Pagina {page}",
@@ -864,9 +864,8 @@
     },
     "fee": "{price} €",
     "longDuration": "7 giorni",
-    "shortDuration": "3 giorni",
-    "longSchedule": "1 giorno di teoria e 6 di pratica su modelli",
-    "shortSchedule": "1 giorno di teoria e 2 di pratica su modelli",
+    "shortDuration": "4 giorni",
+    "shortSchedule": "1 giorno di teoria e 3 giorni di pratica su modelli",
     "materials": "Attrezzature e materiali di consumo inclusi",
     "jewellery": "Strumenti e gioielli inclusi",
     "booking": "Per iscriverti, scrivici su Telegram indicando il corso scelto e le date che preferisci. Concorderemo insieme il calendario.",
@@ -878,7 +877,6 @@
         "title": "Corso base per tatuatori",
         "label": "Corso base",
         "summary": "Impara da zero le tecniche fondamentali del tatuaggio con un corso individuale intensivo.",
-        "schedule": "1 giorno di teoria e 4 giorni di pratica su modelli dal vivo",
         "techniques": "Contorni, riempimento, sfumature, whip shading e colore",
         "materials": "Attrezzatura, materiali di consumo e pratica su modelli inclusi",
         "support": "Diploma e supporto dopo il corso",
@@ -892,15 +890,15 @@
         "extraPractice": "Pratica aggiuntiva sulle tecniche che trovi più difficili"
       },
       "permanent": {
-        "title": "Corso di trucco permanente",
-        "summary": "Tecniche per sopracciglia, labbra ed eyeliner con la guida di un docente.",
+        "title": "Corso base di trucco permanente",
+        "summary": "Formazione individuale in trucco permanente per principianti.",
         "theory": "Teoria del colore, progettazione della forma e igiene",
-        "text": "Studi la teoria del colore, la progettazione della forma e l’igiene. Durante la pratica su modelli applichi queste conoscenze a sopracciglia, labbra ed eyeliner con la guida del docente.",
+        "text": "Eseguirai quattro trattamenti su modelli con la supervisione del docente: due alle sopracciglia, uno alle labbra e uno alle palpebre.",
         "link": "Il trucco permanente in studio"
       },
       "piercing": {
-        "title": "Corso di piercing",
-        "summary": "Tecniche di piercing con la guida di un docente.",
+        "title": "Corso base di piercing",
+        "summary": "Formazione individuale per chi inizia da zero.",
         "theory": "Anatomia, sterilizzazione e cura dopo il piercing",
         "text": "Studi l’anatomia della zona, la sterilizzazione degli strumenti e le cure durante la guarigione. Nelle lezioni pratiche ti eserciti su modelli sotto la supervisione del docente.",
         "link": "I tipi di piercing in studio"
@@ -947,10 +945,8 @@
             "Supporto dopo il corso"
           ],
           "from": "Il corso parte da {price}.",
-          "book": "Iscriviti al corso",
           "programs": "Programmi di formazione",
           "language": "Il calendario è individuale. Le lezioni si tengono in russo.",
-          "day": "Giorno {day}",
           "format": {
             "title": "Come si svolge il corso",
             "paragraphs": [
@@ -1117,29 +1113,10 @@
       "permanent": {
         "title": "Corso di trucco permanente a Chișinău",
         "menu": "Corso di trucco permanente",
-        "lead": "Impara le basi della teoria del colore e del disegno della forma. Da Oblivion Tattoo lavorerai su sopracciglia e labbra di modelli e ti eserciterai a disegnare le codine dell’eyeliner.",
-        "audience": "Puoi iscriverti anche senza esperienza. Parti dal rapporto tra forma e colore nel trucco permanente e applichi questi concetti durante le esercitazioni con uno specialista.",
+        "lead": "Impara il trucco permanente da zero con lezioni individuali e pratica su modelli dal vivo. Acquisirai le tecniche di base per sopracciglia, labbra e palpebre, i primi lavori per il portfolio e le conoscenze per continuare a crescere professionalmente.",
         "imageAlt": "Primo piano delle sopracciglia dopo il trucco permanente",
         "contactTitle": "Iscriviti al corso di trucco permanente",
         "faqTitle": "Domande sul corso di trucco permanente",
-        "program": [
-          {
-            "title": "Teoria del colore, disegno e igiene",
-            "text": "La teoria comprende le basi del colore, il disegno della forma e le regole di igiene."
-          },
-          {
-            "title": "Sopracciglia",
-            "text": "Lavori sulla forma delle sopracciglia di modelli con la guida di uno specialista."
-          },
-          {
-            "title": "Labbra",
-            "text": "Ti eserciti nel trucco permanente delle labbra su modelli, tenendo conto di forma e colore."
-          },
-          {
-            "title": "Disegno delle codine dell’eyeliner",
-            "text": "La parte pratica comprende esercitazioni per disegnare la forma delle codine dell’eyeliner."
-          }
-        ],
         "faq": [
           {
             "question": "Posso iscrivermi se non ho mai fatto trucco permanente?",
@@ -1151,7 +1128,7 @@
           },
           {
             "question": "Su quali zone lavorerò con i modelli?",
-            "answer": "Lavorerai su sopracciglia e labbra. Nella parte pratica ti eserciterai anche a disegnare le codine dell’eyeliner."
+            "answer": "Eseguirai quattro trattamenti su modelli con la supervisione del docente: due alle sopracciglia, uno alle labbra e uno alle palpebre."
           },
           {
             "question": "Lo studio fornisce attrezzatura e materiali di consumo?",
@@ -1161,54 +1138,508 @@
             "question": "Come posso concordare le date?",
             "answer": "Scrivi allo studio su Telegram, indica che ti interessa il corso di trucco permanente e comunica le date in cui sei disponibile. Concorderete il calendario."
           }
-        ]
+        ],
+        "guide": {
+          "benefits": [
+            "5 giorni di lezioni individuali",
+            "1 giorno di teoria e 4 di pratica",
+            "Trucco permanente di sopracciglia, labbra e palpebre",
+            "Calendario flessibile",
+            "Materiali, attrezzature e modelli inclusi",
+            "Dispensa e attestati",
+            "Assistenza dopo il corso"
+          ],
+          "price": "Costo del corso: {price}.",
+          "cardItems": [
+            "Due trattamenti alle sopracciglia, uno alle labbra e uno alle palpebre",
+            "Tecnica base delle sopracciglia effetto polvere",
+            "Colorimetria e disegno della forma",
+            "Attrezzatura, consumabili e modelli inclusi",
+            "Dispensa e attestati",
+            "Assistenza dopo il corso"
+          ],
+          "format": {
+            "title": "Come si svolge il corso",
+            "paragraphs": [
+              "Ogni lezione è individuale. Il docente ti dedica tutta la sua attenzione per l’intera sessione.",
+              "Si comincia con una lezione approfondita di teoria per poi passare alla pratica su modelli sotto la guida del docente.",
+              "A ogni lezione è riservata un’intera giornata. Hai il tempo di completare un trattamento dall’inizio alla fine, comprenderne le fasi e applicare ciò che hai imparato.",
+              "La durata della lezione dipende dalla complessità del trattamento e dal tuo ritmo di lavoro.",
+              "Concordi giorni e orari con il docente. Le lezioni possono svolgersi in giorni non consecutivi, in modo da conciliarle con il lavoro o lo studio.",
+              "Le lezioni si tengono esclusivamente in russo."
+            ]
+          },
+          "audience": {
+            "title": "A chi è rivolto il corso",
+            "intro": "Il corso base si rivolge a chi desidera imparare una nuova professione partendo da zero.",
+            "listIntro": "È adatto a chi:",
+            "items": [
+              "Non ha mai usato un dermografo",
+              "Non ha esperienza nel settore estetico",
+              "Desidera diventare dermopigmentista",
+              "Sta pensando di cambiare professione",
+              "Vuole lavorare in autonomia",
+              "Preferisce lezioni individuali con pratica su modelli"
+            ],
+            "after": [
+              "Puoi iniziare senza preparazione specifica o studi artistici. Il docente spiega ogni argomento in ordine, a partire dalle basi.",
+              "Il corso ti offre una base teorica solida, ti introduce alle tecniche principali e ti accompagna nelle prime esperienze pratiche."
+            ]
+          },
+          "theory": {
+            "title": "La parte teorica",
+            "intro": "Il primo giorno è dedicato alle conoscenze fondamentali per lavorare in sicurezza nel trucco permanente.",
+            "listIntro": "La lezione comprende:",
+            "items": [
+              "Struttura della pelle e introduzione del pigmento",
+              "Caratteristiche della pelle di sopracciglia, labbra e palpebre",
+              "Igiene, disinfezione e sterilizzazione",
+              "Norme igienico-sanitarie e di sicurezza",
+              "Controindicazioni al trucco permanente",
+              "Possibili complicazioni e relative cause",
+              "Preparazione della postazione",
+              "Materiali monouso e protezioni barriera",
+              "Tipi di dermografo e regolazioni",
+              "Tipi di aghi e cartucce e relativi impieghi",
+              "Tipi di pigmenti e loro caratteristiche",
+              "Basi di colorimetria e scelta delle tonalità",
+              "Evoluzione del colore dopo la guarigione",
+              "Uso dell’anestesia e precauzioni",
+              "Posizione della mano e principi di lavoro",
+              "Architettura delle sopracciglia e disegno simmetrico",
+              "Tecnica base delle sopracciglia effetto polvere",
+              "Disegno preparatorio secondo l’anatomia delle labbra",
+              "Scelta dell’eyeliner in base alla forma degli occhi",
+              "Particolarità del trattamento nelle diverse zone",
+              "Consulenza, ascolto delle preferenze e approvazione del disegno",
+              "Calcolo del prezzo dei trattamenti",
+              "Indicazioni per la cura dopo il trattamento",
+              "Fasi di guarigione e valutazione del risultato",
+              "Caratteristiche del ritocco",
+              "Gestione delle domande e dei reclami",
+              "Fotografia dei risultati per il portfolio"
+            ],
+            "after": [
+              "Ricevi una dispensa con gli appunti del corso da consultare quando lavori in autonomia."
+            ]
+          },
+          "schedule": {
+            "title": "Programma del corso in 5 giorni",
+            "days": [
+              {
+                "title": "Teoria",
+                "paragraphs": [
+                  "Esamini tutte le fasi del trattamento: attrezzatura, materiali, colorimetria, igiene, controindicazioni, rapporto con il cliente, preparazione, disegno, inserimento del pigmento e guarigione."
+                ]
+              },
+              {
+                "title": "Sopracciglia effetto polvere",
+                "paragraphs": [
+                  "È la prima lezione pratica su un modello dal vivo.",
+                  "Studi l’architettura delle sopracciglia, disegni la forma seguendo le proporzioni del viso, scegli la tonalità e impari la sfumatura di base.",
+                  "Il docente mostra i passaggi principali, ne spiega l’ordine e segue il tuo lavoro."
+                ]
+              },
+              {
+                "title": "Sopracciglia: consolidamento della tecnica",
+                "paragraphs": [
+                  "Esegui un secondo trattamento effetto polvere su un altro modello.",
+                  "Consolidi il disegno della forma, la simmetria, la scelta del pigmento e l’uniformità della sfumatura.",
+                  "Correggi gli errori tecnici della prima sessione e dedichi più tempo ai passaggi che trovi difficili."
+                ]
+              },
+              {
+                "title": "Trucco permanente delle labbra",
+                "paragraphs": [
+                  "Studi le caratteristiche delle labbra, prepari un disegno che ne rispetti l’anatomia, scegli la tonalità e impari la tecnica acquerello.",
+                  "Ti eserciti a distribuire il pigmento in modo uniforme e a definire con precisione la forma per un risultato naturale."
+                ]
+              },
+              {
+                "title": "Trucco permanente delle palpebre: eyeliner",
+                "paragraphs": [
+                  "Studi la pelle delle palpebre, scegli la linea più adatta alla forma degli occhi, realizzi un disegno simmetrico ed esegui il trattamento sotto la supervisione diretta del docente."
+                ]
+              }
+            ],
+            "outro": "Al termine avrai eseguito quattro trattamenti su modelli dal vivo e avrai i primi lavori per il tuo portfolio."
+          },
+          "techniques": {
+            "title": "Le tecniche che imparerai",
+            "zones": [
+              {
+                "title": "Sopracciglia effetto polvere",
+                "count": "Due trattamenti pratici",
+                "items": [
+                  "Architettura e disegno delle sopracciglia",
+                  "Rispetto della simmetria",
+                  "Scelta della tonalità del pigmento",
+                  "Tecnica di sfumatura di base",
+                  "Distribuzione uniforme del pigmento",
+                  "Guarigione e ritocco"
+                ]
+              },
+              {
+                "title": "Labbra acquerello",
+                "count": "Un trattamento pratico",
+                "items": [
+                  "Disegno secondo l’anatomia naturale delle labbra",
+                  "Colorimetria e scelta delle tonalità",
+                  "Tecnica acquerello",
+                  "Distribuzione uniforme del pigmento",
+                  "Guarigione e ritocco"
+                ]
+              },
+              {
+                "title": "Eyeliner permanente",
+                "count": "Un trattamento pratico",
+                "items": [
+                  "Anatomia degli occhi e pelle delle palpebre",
+                  "Scelta della forma dell’eyeliner",
+                  "Disegno preparatorio e approvazione",
+                  "Fondamenti dell’eyeliner permanente",
+                  "Cura e guarigione"
+                ]
+              }
+            ]
+          },
+          "practice": {
+            "title": "Pratica su modelli dal vivo",
+            "intro": "Ogni lezione pratica si svolge su modelli sotto la guida del docente. Lavorare sulla pelle reale ti permette di conoscere le sue caratteristiche, dialogare con il cliente e acquisire esperienza diretta.",
+            "listIntro": "Segui tutte le fasi del lavoro:",
+            "items": [
+              "Consulenza al cliente",
+              "Scelta della forma e della tonalità",
+              "Disegno e approvazione del progetto",
+              "Preparazione della postazione",
+              "Preparazione della pelle",
+              "Esecuzione del trattamento",
+              "Conclusione della procedura",
+              "Fotografia del risultato",
+              "Indicazioni al cliente per la cura"
+            ],
+            "after": [
+              "Lo studio procura i modelli e il loro coinvolgimento è incluso nel prezzo. Puoi anche portare una persona che conosci per seguirne la guarigione e valutare il risultato nel tempo.",
+              "Il docente supervisiona ogni procedura tenendo conto della tua preparazione e della sicurezza del modello."
+            ]
+          },
+          "included": {
+            "title": "Cosa comprende il prezzo",
+            "intro": "Per iniziare non è necessario acquistare attrezzatura, pigmenti o materiali di consumo.",
+            "listIntro": "Durante il corso hai a disposizione:",
+            "items": [
+              "Dermografi professionali",
+              "Aghi e cartucce",
+              "Pigmenti per sopracciglia, labbra e palpebre",
+              "Materiali per il disegno preparatorio",
+              "Materiali monouso",
+              "Disinfettanti",
+              "Protezioni barriera",
+              "Modelli per le lezioni pratiche",
+              "Dispensa con gli appunti del corso",
+              "Attestati cartacei",
+              "Consulenza e assistenza dopo il corso"
+            ],
+            "after": [
+              "Il prezzo comprende interamente attrezzatura, materiali di consumo e modelli.",
+              "Se possiedi già un dermografo o altra attrezzatura, puoi portarli a lezione. Il docente ti aiuterà con le regolazioni e ti consiglierà come utilizzarli in seguito."
+            ]
+          },
+          "certificates": {
+            "title": "Materiale didattico e attestati",
+            "paragraphs": [
+              "Ricevi una dispensa con appunti dettagliati sulla teoria, consigli e informazioni da consultare nella pratica autonoma.",
+              "Al termine ricevi attestati cartacei nominativi in romeno e in inglese per il corso ideato dal docente e per la masterclass pratica di trucco permanente.",
+              "Su richiesta è disponibile un attestato aggiuntivo in un’altra lingua.",
+              "La dispensa e gli attestati sono inclusi nel prezzo."
+            ]
+          },
+          "support": {
+            "title": "Assistenza dopo il corso",
+            "intro": "Il docente resta a disposizione per le domande professionali che sorgono quando inizi a lavorare in autonomia.",
+            "listIntro": "Puoi richiedere:",
+            "items": [
+              "Aiuto nella scelta del dermografo",
+              "Consigli su pigmenti e cartucce",
+              "Indicazioni per l’acquisto di attrezzatura e consumabili",
+              "Informazioni su negozi e produttori affidabili",
+              "Consulenza sulle tecniche di trucco permanente",
+              "Feedback sui lavori appena eseguiti e dopo la guarigione",
+              "Consigli sulla scelta di forme e tonalità",
+              "Analisi degli errori tecnici e suggerimenti per migliorare"
+            ]
+          }
+        }
       },
       "piercing": {
         "title": "Corso di piercing a Chișinău",
         "menu": "Corso di piercing",
-        "lead": "Studia l’anatomia della zona da forare, la sterilizzazione degli strumenti e la cura durante la guarigione. Poi fai pratica su modelli con un piercer di Oblivion Tattoo.",
-        "audience": "Il corso è adatto ai principianti. Prima di passare alla pratica, studi le caratteristiche della zona da forare e come si preparano gli strumenti.",
+        "lead": "Impara a realizzare piercing da zero con lezioni individuali e pratica su modelli. Studierai i tipi di piercing più comuni, imparerai a scegliere strumenti e gioielli e metterai in pratica la teoria con il docente.",
         "imageAlt": "Primo piano di un piercing alla narice con un cristallo trasparente",
-        "contactTitle": "Iscriviti al corso di piercing",
+        "contactTitle": "Fai il primo passo per diventare piercer",
         "faqTitle": "Domande sul corso di piercing",
-        "program": [
-          {
-            "title": "Anatomia della zona da forare",
-            "text": "Durante la teoria studi le caratteristiche anatomiche della zona in cui si esegue il piercing."
-          },
-          {
-            "title": "Sterilizzazione e cura",
-            "text": "Impari come si sterilizzano gli strumenti e come ci si prende cura del piercing durante la guarigione."
-          },
-          {
-            "title": "Tecnica di foratura",
-            "text": "Ti eserciti nella tecnica su modelli con la guida di un piercer."
-          }
-        ],
         "faq": [
           {
-            "question": "Serve esperienza nel piercing?",
-            "answer": "No. Il corso inizia con la teoria e prosegue con la pratica sotto la guida di un piercer."
+            "question": "Posso frequentare il corso senza esperienza?",
+            "answer": "Sì. Si parte dalla teoria e si passa poi ai piercing su modelli sotto la supervisione diretta del docente."
           },
           {
-            "question": "La sterilizzazione degli strumenti fa parte del programma?",
-            "answer": "Sì. Nella parte teorica si studiano la sterilizzazione degli strumenti e l’anatomia della zona da forare."
+            "question": "Perché a volte il corso dura cinque giorni anziché quattro?",
+            "answer": "Il programma prevede quattro giornate. Se un modello non può presentarsi per il piercing previsto, la lezione può essere spostata a una giornata aggiuntiva per completare il programma."
           },
           {
-            "question": "Il corso tratta la cura del piercing?",
-            "answer": "Sì. La cura del piercing durante la guarigione fa parte della teoria."
-          },
-          {
-            "question": "Come si svolge la parte pratica?",
-            "answer": "Ti eserciti nella tecnica di foratura su modelli con la guida di un piercer."
-          },
-          {
-            "question": "Devo portare strumenti o gioielli?",
-            "answer": "Lo studio fornisce gli strumenti e i gioielli per le esercitazioni."
+            "question": "Devo acquistare strumenti e gioielli?",
+            "answer": "No. Strumenti, aghi professionali, cateteri, gioielli, materiali di consumo e modelli sono forniti per le lezioni e inclusi nel prezzo."
           }
         ],
-        "fallbackAlt": "Illustrazione di piercing a orecchio, naso e lingua"
-      }
+        "fallbackAlt": "Illustrazione di piercing a orecchio, naso e lingua",
+        "contactParagraphs": [
+          "Impara da zero i piercing più comuni, studia la teoria e fai la tua prima esperienza su modelli.",
+          "Lezioni individuali, orari flessibili, strumenti professionali e assistenza dopo il corso.",
+          "Scrivimi per una consulenza e per concordare le date delle lezioni."
+        ],
+        "guide": {
+          "benefits": [
+            "4 giorni di lezioni individuali",
+            "1 giorno di teoria e 3 di pratica",
+            "Studio dei piercing più comuni",
+            "Lavoro con aghi professionali e cateteri",
+            "Orari flessibili",
+            "Strumenti, materiali di consumo, gioielli e modelli inclusi",
+            "Dispensa e attestati",
+            "Assistenza dopo il corso"
+          ],
+          "price": "Costo del corso: {price}.",
+          "cardItems": [
+            "Piercing comuni all’orecchio, al viso e al corpo",
+            "Uso di aghi professionali e cateteri",
+            "Scelta dei gioielli",
+            "Igiene, disinfezione e sterilizzazione",
+            "Strumenti, materiali di consumo, gioielli e modelli inclusi",
+            "Dispensa e attestati cartacei",
+            "Assistenza dopo il corso"
+          ],
+          "format": {
+            "title": "Come si svolge il corso",
+            "paragraphs": [
+              "Le lezioni sono individuali. Il docente segue esclusivamente te per tutta la durata della lezione.",
+              "Dopo una lezione approfondita di teoria, realizzerai piercing su modelli sotto la supervisione diretta del docente.",
+              "Ogni lezione lascia il tempo necessario per studiare le zone previste, eseguire le procedure e discutere i tuoi dubbi.",
+              "Concordi giorni e orari con il docente. Le lezioni possono svolgersi in giorni non consecutivi, compatibilmente con il lavoro o lo studio.",
+              "Il programma dura quattro giorni. Se un modello per un determinato piercing non può presentarsi nel giorno previsto, può essere necessaria una quinta giornata.",
+              "Tutte le lezioni si svolgono in russo."
+            ]
+          },
+          "audience": {
+            "title": "A chi è rivolto",
+            "intro": "Il corso base è pensato per chi vuole imparare una nuova professione partendo da zero.",
+            "listIntro": "È adatto a te se:",
+            "items": [
+              "Non hai mai studiato piercing",
+              "Non hai mai eseguito un piercing",
+              "Vuoi diventare piercer",
+              "Stai pensando di cambiare lavoro",
+              "Cerchi sia basi teoriche sia esperienza pratica",
+              "Preferisci lezioni individuali con pratica su modelli"
+            ],
+            "after": [
+              "Puoi iniziare senza preparazione: ogni argomento viene spiegato a partire dalle basi.",
+              "L’obiettivo è costruire una base teorica, conoscere le particolarità dei diversi piercing e fare la tua prima esperienza pratica."
+            ]
+          },
+          "theory": {
+            "title": "La parte teorica",
+            "intro": "La prima giornata è dedicata alle conoscenze necessarie per eseguire piercing in sicurezza.",
+            "listIntro": "La lezione tratta:",
+            "items": [
+              "Anatomia di base e caratteristiche delle diverse zone",
+              "Tipi di piercing e loro particolarità",
+              "Igiene, disinfezione e sterilizzazione",
+              "Norme igieniche e regole di sicurezza",
+              "Asepsi e antisepsi",
+              "Controindicazioni al piercing",
+              "Possibili complicanze e relative cause",
+              "Allestimento della postazione per la procedura",
+              "Materiali monouso e protezioni di barriera",
+              "Tipi di aghi professionali e loro impiego",
+              "Tipi di cateteri e loro impiego",
+              "Scelta degli strumenti per ogni piercing",
+              "Tipi di gioielli per piercing",
+              "Materiali dei gioielli",
+              "Misura, spessore e forma del primo gioiello",
+              "Scelta del gioiello per ciascuna zona",
+              "Valutazione dell’anatomia individuale",
+              "Marcatura e conferma del punto con il cliente",
+              "Principi di esecuzione del piercing",
+              "Inserimento del gioiello",
+              "Tempi e fasi di guarigione nelle diverse zone",
+              "Cura del piercing",
+              "Cambio del gioiello e passaggio a uno più corto dopo la riduzione del gonfiore iniziale",
+              "Cause di infiammazione, migrazione e rigetto",
+              "Segni di complicanze che richiedono una visita medica",
+              "Consulenza e comunicazione con i clienti",
+              "Calcolo del prezzo delle procedure",
+              "Gestione di domande e reclami",
+              "Fotografia dei lavori per il portfolio"
+            ],
+            "after": [
+              "Ricevi una dispensa con gli appunti della parte teorica da consultare anche dopo il corso."
+            ]
+          },
+          "schedule": {
+            "title": "Il programma in quattro giorni",
+            "days": [
+              {
+                "title": "Teoria",
+                "paragraphs": [
+                  "Studierai anatomia, tipi di piercing, strumenti, aghi, cateteri e gioielli, insieme a norme igieniche, sterilizzazione, controindicazioni, guarigione e cura.",
+                  "Conoscerai gli strumenti e i materiali di consumo e ripercorrerai le fasi di una procedura."
+                ]
+              },
+              {
+                "title": "Pratica su modelli",
+                "paragraphs": [
+                  "Eseguirai i primi piercing sotto la supervisione diretta del docente.",
+                  "Valuterai l’anatomia del modello, sceglierai il gioiello, segnerai il punto ed eseguirai il piercing.",
+                  "Il docente mostra i passaggi principali, ne spiega la sequenza e segue il tuo lavoro."
+                ]
+              },
+              {
+                "title": "Pratica su modelli",
+                "paragraphs": [
+                  "Proseguirai lo studio di diversi tipi di piercing.",
+                  "Lavorerai su zone anatomiche diverse con aghi professionali e cateteri. Ti eserciterai nella scelta di strumenti e gioielli e nell’esecuzione dei piercing.",
+                  "Discuterai gli errori tecnici e le difficoltà incontrate."
+                ]
+              },
+              {
+                "title": "Pratica e consolidamento",
+                "paragraphs": [
+                  "Eseguirai sugli altri modelli i piercing previsti che restano da completare.",
+                  "Riprenderai quanto appreso, ripeterai alcuni piercing se ci sono modelli disponibili e discuterai le tue domande con il docente."
+                ]
+              }
+            ],
+            "outro": "L’ordine dei piercing nei giorni di pratica dipende dalla disponibilità e dall’anatomia dei modelli."
+          },
+          "techniques": {
+            "title": "Zone e tipi di piercing trattati",
+            "zones": [
+              {
+                "title": "Orecchio",
+                "items": [
+                  "Lobo",
+                  "Helix",
+                  "Flat",
+                  "Conch",
+                  "Tragus",
+                  "Rook",
+                  "Daith"
+                ]
+              },
+              {
+                "title": "Viso",
+                "items": [
+                  "Sopracciglio",
+                  "Narice (nostril)",
+                  "Labbro"
+                ]
+              },
+              {
+                "title": "Cavo orale",
+                "items": [
+                  "Lingua"
+                ]
+              },
+              {
+                "title": "Corpo",
+                "items": [
+                  "Ombelico"
+                ]
+              }
+            ],
+            "after": [
+              "Se sono disponibili modelli, potrai ripetere alcuni piercing per consolidare le competenze.",
+              "Per ogni zona studierai anatomia, strumenti e gioielli adatti, tecnica, tempi di guarigione e cura."
+            ]
+          },
+          "practice": {
+            "title": "Pratica su modelli",
+            "intro": "Il docente supervisiona direttamente ogni sessione pratica su modelli. Imparerai a riconoscere le differenze anatomiche, realizzare i primi piercing e comunicare con i clienti.",
+            "listIntro": "Durante la pratica affronterai tutte le fasi:",
+            "items": [
+              "Consulenza con il cliente",
+              "Valutazione dell’anatomia",
+              "Verifica delle controindicazioni",
+              "Scelta del gioiello",
+              "Preparazione di strumenti e materiali",
+              "Preparazione della pelle",
+              "Marcatura e conferma del punto",
+              "Esecuzione del piercing",
+              "Inserimento del gioiello",
+              "Conclusione della procedura",
+              "Fotografia del risultato",
+              "Indicazioni per la cura"
+            ],
+            "after": [
+              "Lo studio si occupa dei modelli, inclusi nel prezzo.",
+              "Puoi anche portare persone che conosci per seguire in seguito la guarigione dei piercing eseguiti.",
+              "Per ogni procedura il docente tiene conto della tua preparazione, dell’anatomia del modello e della sua sicurezza."
+            ]
+          },
+          "included": {
+            "title": "Cosa comprende il prezzo",
+            "intro": "Non occorre acquistare strumenti, gioielli o materiali prima dell’inizio.",
+            "listIntro": "Durante il corso sono disponibili:",
+            "items": [
+              "Strumenti professionali per piercing",
+              "Aghi professionali per piercing",
+              "Cateteri",
+              "Gioielli di primo inserimento",
+              "Strumenti per l’inserimento dei gioielli",
+              "Materiali per la marcatura",
+              "Materiali monouso",
+              "Disinfettanti",
+              "Protezioni di barriera",
+              "Modelli per le lezioni pratiche",
+              "Dispensa con gli appunti del corso",
+              "Attestati nominativi cartacei",
+              "Consulenza e assistenza dopo il corso"
+            ],
+            "after": [
+              "Non sono previsti supplementi per strumenti, gioielli, materiali o modelli.",
+              "Se hai già degli strumenti, puoi portarli: il docente ti aiuterà a capirne la funzione e l’impiego."
+            ]
+          },
+          "certificates": {
+            "title": "Dispensa e attestati",
+            "paragraphs": [
+              "Ricevi una dispensa con appunti dettagliati di teoria e indicazioni da consultare quando inizierai a lavorare in autonomia.",
+              "Al termine ricevi attestati nominativi cartacei in romeno e inglese per il corso ideato dal docente e per il laboratorio pratico di piercing.",
+              "Su richiesta, l’attestato in romeno può essere rilasciato in un’altra lingua, in base al Paese in cui intendi lavorare.",
+              "La dispensa e gli attestati sono inclusi nel prezzo."
+            ]
+          },
+          "support": {
+            "title": "Assistenza dopo il corso",
+            "intro": "Il docente resta a disposizione per le domande professionali che emergono nella pratica autonoma.",
+            "listIntro": "Puoi chiedere aiuto per:",
+            "items": [
+              "Scegliere strumenti professionali",
+              "Selezionare aghi e cateteri",
+              "Scegliere i gioielli",
+              "Acquistare materiali di consumo",
+              "Trovare negozi e produttori affidabili",
+              "Discutere le tecniche per diversi tipi di piercing",
+              "Ricevere un parere sui lavori eseguiti",
+              "Approfondire gli aspetti della guarigione",
+              "Analizzare errori tecnici e migliorare il lavoro"
+            ]
+          }
+        }
+      },
+      "book": "Iscriviti al corso",
+      "day": "Giorno {day}"
     },
     "certificateSection": {
       "certificates": {
@@ -1236,7 +1667,7 @@
         },
         {
           "question": "Quanti giorni dura il corso?",
-          "answer": "Il corso base per tatuatori dura 5 giorni e il corso esteso ne dura 7. Il trucco permanente si studia in 7 giorni e il piercing in 3. Ogni corso inizia con un giorno di teoria."
+          "answer": "Il corso base per tatuatori dura 5 giorni e il corso esteso ne dura 7. Il trucco permanente si studia in 5 giorni e il piercing in 4. Ogni corso inizia con un giorno di teoria."
         },
         {
           "question": "I materiali sono inclusi?",
@@ -1256,6 +1687,7 @@
         }
       ]
     },
-    "basicDuration": "5 giorni"
+    "basicDuration": "5 giorni",
+    "basicSchedule": "1 giorno di teoria e 4 giorni di pratica su modelli dal vivo"
   }
 }

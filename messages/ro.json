@@ -84,19 +84,19 @@
     },
     "permanentCourse": {
       "title": "Curs de machiaj permanent în Chișinău | Oblivion Tattoo",
-      "description": "Curs de șapte zile în Chișinău, la 450 €. Înveți cromatică, lucrezi pe sprâncene și buze și exersezi trasarea codițelor de eyeliner. Materiale incluse."
+      "description": "Curs individual de machiaj permanent la Chișinău, 5 zile, 450 €. O zi de teorie și patru proceduri pe modele: sprâncene pudrate, buze în acuarelă și conturul pleoapelor."
     },
     "piercingCourse": {
       "title": "Curs de piercing în Chișinău | Oblivion Tattoo",
-      "description": "Curs de piercing în Chișinău, trei zile la 300 €. Anatomie, sterilizare, îngrijire și două zile de practică pe modele. Instrumente și bijuterii incluse."
+      "description": "Curs individual de piercing în Chișinău, 4 zile la 300 €. O zi de teorie și trei zile de practică pe modele. Instrumentele, bijuteriile și consumabilele sunt incluse."
     },
     "coursePageMetadata": {
       "title": "Cursuri de tatuaj și machiaj permanent în Chișinău | Oblivion Tattoo",
-      "description": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 7 zile (450 €) și piercing în 3 zile (300 €), cu practică pe modele.",
+      "description": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 5 zile (450 €) și piercing în 4 zile (300 €), cu practică pe modele.",
       "openGraphTitle": "Cursuri pentru artiști tatuatori și specialiști în machiaj permanent | Oblivion Tattoo Academy",
-      "openGraphDescription": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 7 zile (450 €) și piercing în 3 zile (300 €), cu practică pe modele.",
+      "openGraphDescription": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 5 zile (450 €) și piercing în 4 zile (300 €), cu practică pe modele.",
       "twitterTitle": "Cursuri de tatuaj și machiaj permanent în Chișinău | Oblivion Tattoo",
-      "twitterDescription": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 7 zile (450 €) și piercing în 3 zile (300 €), cu practică pe modele."
+      "twitterDescription": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 5 zile (450 €) și piercing în 4 zile (300 €), cu practică pe modele."
     },
     "galleryPageMetadata": {
       "pageLabel": "Pagina {page}",
@@ -864,9 +864,8 @@
     },
     "fee": "{price} €",
     "longDuration": "7 zile",
-    "shortDuration": "3 zile",
-    "longSchedule": "o zi de teorie și 6 zile de practică pe modele",
-    "shortSchedule": "o zi de teorie și 2 zile de practică pe modele",
+    "shortDuration": "4 zile",
+    "shortSchedule": "O zi de teorie și 3 zile de practică pe modele",
     "materials": "Echipament și consumabile incluse",
     "jewellery": "Instrumente și bijuterii incluse",
     "booking": "Pentru înscriere, scrie-ne pe Telegram. Spune-ne ce curs ai ales și ce date preferi, ca să stabilim programul împreună.",
@@ -878,7 +877,6 @@
         "title": "Curs de bază pentru tatuatori",
         "label": "Curs de bază",
         "summary": "Înveți de la zero tehnicile de bază ale tatuajului într-un curs intensiv, cu îndrumare individuală.",
-        "schedule": "1 zi de teorie și 4 zile de practică pe modele umane",
         "techniques": "Contur, umplere, umbre, whip shading și culoare",
         "materials": "Echipamentul, consumabilele și practica pe modele sunt incluse",
         "support": "Diplomă și sprijin după curs",
@@ -892,15 +890,15 @@
         "extraPractice": "Exerciții suplimentare pentru tehnicile care îți dau dificultăți"
       },
       "permanent": {
-        "title": "Curs de machiaj permanent",
-        "summary": "Tehnici pentru sprâncene, buze și conturul ochilor, sub îndrumarea unui specialist.",
+        "title": "Curs de bază de machiaj permanent",
+        "summary": "Pregătire individuală în machiaj permanent, de la zero.",
         "theory": "Colorimetrie, desenarea formei și igienă",
-        "text": "Studiezi colorimetria, desenarea formei și igiena. Apoi exersezi pe modele tehnici pentru sprâncene, buze și conturul ochilor, sub îndrumarea instructorului.",
+        "text": "Vei realiza patru proceduri pe modele, sub îndrumarea instructorului: două la sprâncene, una la buze și una la pleoape.",
         "link": "Machiaj permanent în studio"
       },
       "piercing": {
-        "title": "Curs de piercing",
-        "summary": "Tehnici de piercing sub îndrumarea unui specialist.",
+        "title": "Curs de bază de piercing",
+        "summary": "Înveți piercing de la zero, în ședințe individuale.",
         "theory": "Anatomie, sterilizare și îngrijire după piercing",
         "text": "Studiezi anatomia zonei, sterilizarea instrumentelor și îngrijirea în perioada de vindecare. În partea practică exersezi perforarea pe modele, cu instructorul alături.",
         "link": "Tipuri de piercing în studio"
@@ -947,10 +945,8 @@
             "Sprijin după curs"
           ],
           "from": "Costul cursului pornește de la {price}.",
-          "book": "Înscrie-te la curs",
           "programs": "Programe de studiu",
           "language": "Programul se stabilește individual. Lecțiile se desfășoară în limba rusă.",
-          "day": "Ziua {day}",
           "format": {
             "title": "Cum se desfășoară cursul",
             "paragraphs": [
@@ -1117,29 +1113,10 @@
       "permanent": {
         "title": "Curs de machiaj permanent în Chișinău",
         "menu": "Curs de machiaj permanent",
-        "lead": "Înveți noțiuni de cromatică și cum să trasezi forma. La Oblivion Tattoo lucrezi pe sprâncenele și buzele modelelor și exersezi trasarea codițelor de eyeliner.",
-        "audience": "Te poți înscrie fără experiență. Începi prin a înțelege relația dintre formă și culoare, apoi aplici aceste noțiuni alături de un specialist în machiaj permanent.",
+        "lead": "Învață machiajul permanent de la zero, în lecții individuale cu practică pe modele. Vei exersa tehnicile de bază pentru sprâncene, buze și pleoape, vei obține primele lucrări pentru portofoliu și cunoștințele necesare pentru a continua să te dezvolți profesional.",
         "imageAlt": "Sprâncene după machiaj permanent, fotografiate de aproape",
         "contactTitle": "Înscrie-te la cursul de machiaj permanent",
         "faqTitle": "Întrebări despre cursul de machiaj permanent",
-        "program": [
-          {
-            "title": "Cromatică, trasarea formei și igienă",
-            "text": "La teorie studiezi bazele cromaticii, trasarea formei și regulile de igienă."
-          },
-          {
-            "title": "Sprâncene",
-            "text": "Lucrezi la forma sprâncenelor pe modele sub îndrumarea specialistului."
-          },
-          {
-            "title": "Buze",
-            "text": "Exersezi machiajul permanent al buzelor pe modele, ținând cont de formă și culoare."
-          },
-          {
-            "title": "Trasarea codițelor de eyeliner",
-            "text": "În partea practică exersezi și trasarea formei codițelor de eyeliner."
-          }
-        ],
         "faq": [
           {
             "question": "Pot veni dacă nu am mai făcut machiaj permanent?",
@@ -1151,7 +1128,7 @@
           },
           {
             "question": "Pe ce zone lucrez cu modele?",
-            "answer": "Lucrezi pe sprâncene și buze. În partea practică exersezi și trasarea codițelor de eyeliner."
+            "answer": "Vei realiza patru proceduri pe modele, sub îndrumarea instructorului: două la sprâncene, una la buze și una la pleoape."
           },
           {
             "question": "Studioul asigură echipamentul și consumabilele?",
@@ -1161,54 +1138,508 @@
             "question": "Cum stabilesc perioada de curs?",
             "answer": "Scrie studioului pe Telegram, menționează cursul de machiaj permanent și spune în ce perioadă poți veni. Veți stabili împreună programul."
           }
-        ]
+        ],
+        "guide": {
+          "benefits": [
+            "5 zile de instruire individuală",
+            "O zi de teorie și 4 zile de practică",
+            "Machiaj permanent pentru sprâncene, buze și pleoape",
+            "Program flexibil",
+            "Toate materialele, echipamentul și modelele incluse",
+            "Suport de curs și certificate",
+            "Îndrumare după absolvire"
+          ],
+          "price": "Prețul cursului: {price}.",
+          "cardItems": [
+            "Două lucrări la sprâncene, una la buze și una la pleoape",
+            "Tehnica de bază a sprâncenelor pudrate",
+            "Colorimetrie și desenarea formei",
+            "Echipament, consumabile și modele incluse",
+            "Suport de curs și certificate",
+            "Îndrumare după curs"
+          ],
+          "format": {
+            "title": "Cum se desfășoară cursul",
+            "paragraphs": [
+              "Lecțiile se desfășoară exclusiv individual. Pe toată durata ședinței, instructorul îți acordă întreaga atenție.",
+              "Începi cu o lecție detaliată de teorie, apoi lucrezi pe modele sub îndrumarea instructorului.",
+              "Fiecărei lecții îi este rezervată o zi întreagă. Ai timp să parcurgi o procedură de la început până la sfârșit, să înțelegi fiecare etapă și să aplici ce ai învățat.",
+              "Durata ședinței depinde de complexitatea procedurii și de ritmul tău de lucru.",
+              "Stabilești zilele și orele împreună cu instructorul. Poți programa lecțiile în zile neconsecutive, în funcție de serviciu sau studii.",
+              "Cursul se predă exclusiv în limba rusă."
+            ]
+          },
+          "audience": {
+            "title": "Cui i se adresează cursul",
+            "intro": "Cursul de bază este conceput pentru începătorii care vor să învețe o profesie de la zero.",
+            "listIntro": "Ți se potrivește dacă:",
+            "items": [
+              "Nu ai folosit niciodată un aparat de machiaj permanent",
+              "Nu ai experiență în domeniul frumuseții",
+              "Vrei să devii specialist în machiaj permanent",
+              "Te gândești la o schimbare de carieră",
+              "Vrei să lucrezi pe cont propriu",
+              "Preferi lecțiile individuale cu practică pe modele"
+            ],
+            "after": [
+              "Poți începe fără pregătire prealabilă sau studii artistice. Noțiunile sunt explicate pe rând, pornind de la bază.",
+              "Cursul îți oferă o bază teoretică solidă, te familiarizează cu tehnicile principale și îți oferă prima experiență practică în realizarea procedurilor."
+            ]
+          },
+          "theory": {
+            "title": "Partea teoretică",
+            "intro": "Prima zi este dedicată cunoștințelor necesare pentru a lucra în siguranță în machiajul permanent.",
+            "listIntro": "Lecția include:",
+            "items": [
+              "Structura pielii și implantarea pigmentului",
+              "Particularitățile pielii sprâncenelor, buzelor și pleoapelor",
+              "Igienă, dezinfecție și sterilizare",
+              "Norme sanitare și reguli de siguranță",
+              "Contraindicații pentru machiajul permanent",
+              "Complicații posibile și cauzele lor",
+              "Pregătirea postului de lucru",
+              "Materiale de unică folosință și protecție de barieră",
+              "Tipuri de aparate și reglarea lor",
+              "Tipuri de ace și cartușe și utilizarea lor",
+              "Tipuri de pigmenți și proprietățile lor",
+              "Bazele colorimetriei și alegerea nuanțelor",
+              "Cum se schimbă culoarea pigmentului după vindecare",
+              "Utilizarea anesteziei și măsuri de precauție",
+              "Poziția mâinii și principiile de lucru",
+              "Arhitectura sprâncenelor și desenarea unei forme simetrice",
+              "Tehnica de bază a sprâncenelor pudrate",
+              "Schițarea buzelor în funcție de anatomia lor",
+              "Alegerea liniei de eyeliner în funcție de forma ochilor",
+              "Particularitățile fiecărei zone tratate",
+              "Consultația, preferințele clientului și aprobarea formei",
+              "Calcularea prețului procedurii",
+              "Recomandări de îngrijire după procedură",
+              "Etapele vindecării și evaluarea rezultatului",
+              "Particularitățile retușului",
+              "Gestionarea întrebărilor și reclamațiilor clienților",
+              "Fotografierea lucrărilor pentru portofoliu"
+            ],
+            "after": [
+              "Primești un suport tipărit cu notițele de curs, la care poți reveni când lucrezi pe cont propriu."
+            ]
+          },
+          "schedule": {
+            "title": "Programul cursului pe 5 zile",
+            "days": [
+              {
+                "title": "Teorie",
+                "paragraphs": [
+                  "Studiezi toate etapele: echipamentul, materialele, colorimetria, igiena, contraindicațiile, consultația, pregătirea, desenarea formei, implantarea pigmentului și vindecarea."
+                ]
+              },
+              {
+                "title": "Sprâncene pudrate",
+                "paragraphs": [
+                  "Prima ședință practică are loc pe model.",
+                  "Studiezi arhitectura sprâncenelor, desenezi forma în funcție de proporțiile feței, alegi nuanța și exersezi tehnica de pudrare.",
+                  "Instructorul demonstrează etapele principale, explică ordinea lor și îți supraveghează lucrul."
+                ]
+              },
+              {
+                "title": "Sprâncene: consolidarea tehnicii",
+                "paragraphs": [
+                  "Realizezi a doua lucrare de pudrare pe un alt model.",
+                  "Exersezi desenarea formei, simetria, alegerea pigmentului și distribuirea sa uniformă.",
+                  "Corectezi erorile de la prima ședință și dedici mai mult timp etapelor care îți pun probleme."
+                ]
+              },
+              {
+                "title": "Machiajul permanent al buzelor",
+                "paragraphs": [
+                  "Studiezi particularitățile buzelor, trasezi schița după anatomia naturală, alegi nuanța și exersezi tehnica acuarelă.",
+                  "Urmărești distribuirea uniformă a pigmentului și definirea atentă a formei pentru un rezultat natural."
+                ]
+              },
+              {
+                "title": "Machiajul permanent al pleoapelor: eyeliner",
+                "paragraphs": [
+                  "Studiezi pielea pleoapelor, alegi linia potrivită formei ochilor, desenezi o schiță simetrică și realizezi procedura sub supravegherea directă a instructorului."
+                ]
+              }
+            ],
+            "outro": "La final ai experiența a patru proceduri pe modele și primele lucrări pentru portofoliu."
+          },
+          "techniques": {
+            "title": "Tehnicile studiate la curs",
+            "zones": [
+              {
+                "title": "Sprâncene pudrate",
+                "count": "Două lucrări practice",
+                "items": [
+                  "Arhitectura și desenarea formei sprâncenelor",
+                  "Păstrarea simetriei",
+                  "Alegerea nuanței pigmentului",
+                  "Tehnica de bază a pudrării",
+                  "Distribuirea uniformă a pigmentului",
+                  "Vindecare și retuș"
+                ]
+              },
+              {
+                "title": "Buze în tehnica acuarelă",
+                "count": "O lucrare practică",
+                "items": [
+                  "Desenarea formei după anatomia naturală a buzelor",
+                  "Colorimetrie și alegerea nuanțelor",
+                  "Tehnica acuarelă",
+                  "Distribuirea uniformă a pigmentului",
+                  "Vindecare și retuș"
+                ]
+              },
+              {
+                "title": "Eyeliner permanent",
+                "count": "O lucrare practică",
+                "items": [
+                  "Anatomia ochilor și pielea pleoapelor",
+                  "Alegerea formei liniei de eyeliner",
+                  "Desenarea și aprobarea schiței",
+                  "Bazele aplicării eyelinerului permanent",
+                  "Îngrijire și vindecare"
+                ]
+              }
+            ]
+          },
+          "practice": {
+            "title": "Practica pe modele",
+            "intro": "Toate ședințele practice au loc pe modele, sub îndrumarea instructorului. Vei lucra pe piele reală, vei comunica cu clienții și vei dobândi experiență în efectuarea procedurilor.",
+            "listIntro": "Parcurgi fiecare etapă:",
+            "items": [
+              "Consultația cu clientul",
+              "Alegerea formei și a nuanței",
+              "Desenarea și aprobarea schiței",
+              "Pregătirea postului de lucru",
+              "Pregătirea pielii",
+              "Efectuarea procedurii",
+              "Încheierea procedurii",
+              "Fotografierea rezultatului",
+              "Recomandări de îngrijire pentru client"
+            ],
+            "after": [
+              "Studioul asigură modelele, iar costul este inclus. Poți veni și cu o persoană cunoscută pentru a urmări vindecarea și a evalua rezultatul.",
+              "Instructorul supraveghează direct fiecare procedură, ținând cont de nivelul tău de pregătire și de siguranța modelului."
+            ]
+          },
+          "included": {
+            "title": "Ce include prețul cursului",
+            "intro": "Poți începe cursul fără să cumperi în prealabil aparatură, pigmenți sau consumabile.",
+            "listIntro": "Pe durata cursului îți sunt puse la dispoziție:",
+            "items": [
+              "Aparate profesionale de machiaj permanent",
+              "Ace și cartușe",
+              "Pigmenți pentru sprâncene, buze și pleoape",
+              "Materiale pentru schițe",
+              "Consumabile de unică folosință",
+              "Dezinfectanți",
+              "Materiale de protecție de barieră",
+              "Modele pentru lecțiile practice",
+              "Suport tipărit cu notițele de curs",
+              "Certificate tipărite",
+              "Consultații și îndrumare după curs"
+            ],
+            "after": [
+              "Echipamentul, consumabilele și modelele sunt acoperite integral de taxa de curs.",
+              "Dacă ai deja un aparat sau alt echipament, îl poți aduce. Instructorul te ajută cu reglajele și îți explică cum să îl folosești în continuare."
+            ]
+          },
+          "certificates": {
+            "title": "Materialele de curs și certificatele",
+            "paragraphs": [
+              "Primești un suport de curs cu notițe detaliate din partea teoretică, recomandări și informații pentru practica independentă.",
+              "La absolvire primești certificate nominale tipărite, în română și engleză, pentru cursul de autor și atelierul practic de machiaj permanent.",
+              "La cerere, poți primi un certificat suplimentar în altă limbă.",
+              "Suportul de curs și certificatele sunt incluse în preț."
+            ]
+          },
+          "support": {
+            "title": "Îndrumare după absolvire",
+            "intro": "Instructorul rămâne disponibil pentru întrebările profesionale care apar când începi să lucrezi pe cont propriu.",
+            "listIntro": "Poți solicita:",
+            "items": [
+              "Ajutor la alegerea aparatului",
+              "Recomandări pentru pigmenți și cartușe",
+              "Sfaturi privind achiziția echipamentului și a consumabilelor",
+              "Informații despre magazine și producători de încredere",
+              "Consultații privind tehnicile de machiaj permanent",
+              "Feedback asupra lucrărilor proaspete și vindecate",
+              "Îndrumare la alegerea formei și a nuanțelor",
+              "Analiza erorilor tehnice și recomandări pentru îmbunătățirea lucrărilor"
+            ]
+          }
+        }
       },
       "piercing": {
         "title": "Curs de piercing în Chișinău",
         "menu": "Curs de piercing",
-        "lead": "Înveți despre anatomia zonei, sterilizarea instrumentelor și îngrijirea în timpul vindecării. Apoi exersezi tehnica pe modele alături de un specialist Oblivion Tattoo.",
-        "audience": "Cursul este potrivit pentru începători. Înainte de practică, studiezi particularitățile zonei în care se face piercingul și cum se pregătesc instrumentele.",
+        "lead": "Înveți piercing de la zero, individual, cu practică pe modele. Studiezi cele mai întâlnite tipuri de piercing, înveți să alegi instrumentele și bijuteriile potrivite și aplici teoria sub îndrumarea instructorului.",
         "imageAlt": "Piercing în nară cu o bijuterie cu cristal transparent",
-        "contactTitle": "Înscrie-te la cursul de piercing",
+        "contactTitle": "Fă primul pas spre meseria de specialist în piercing",
         "faqTitle": "Întrebări despre cursul de piercing",
-        "program": [
-          {
-            "title": "Anatomia zonei de perforat",
-            "text": "La teorie studiezi caracteristicile anatomice ale zonei în care se face piercingul."
-          },
-          {
-            "title": "Sterilizare și îngrijire",
-            "text": "Înveți despre sterilizarea instrumentelor și despre îngrijirea piercingului în timpul vindecării."
-          },
-          {
-            "title": "Tehnica de perforare",
-            "text": "Exersezi tehnica pe modele sub îndrumarea unui specialist în piercing."
-          }
-        ],
         "faq": [
           {
-            "question": "Am nevoie de experiență în piercing?",
-            "answer": "Nu. Cursul începe cu teorie și continuă cu practică sub îndrumarea unui specialist."
+            "question": "Pot urma cursul fără experiență?",
+            "answer": "Da. Cursul începe cu teoria, apoi realizezi piercinguri pe modele sub supravegherea directă a instructorului."
           },
           {
-            "question": "Sterilizarea instrumentelor face parte din programă?",
-            "answer": "Da. La teorie studiezi sterilizarea instrumentelor și anatomia zonei în care se face piercingul."
+            "question": "De ce cursul poate dura cinci zile în loc de patru?",
+            "answer": "Programa este concepută pentru patru zile. Dacă un model nu poate veni la data stabilită, ședința respectivă poate fi mutată într-o zi suplimentară, astfel încât să parcurgi întreaga programă."
           },
           {
-            "question": "Se discută despre îngrijirea piercingului?",
-            "answer": "Da. Îngrijirea piercingului în timpul vindecării face parte din teorie."
-          },
-          {
-            "question": "Cum se desfășoară practica?",
-            "answer": "Exersezi tehnica de perforare pe modele sub îndrumarea unui specialist în piercing."
-          },
-          {
-            "question": "Trebuie să aduc instrumente sau bijuterii?",
-            "answer": "Studioul oferă instrumentele și bijuteriile necesare la ședințele de practică."
+            "question": "Trebuie să cumpăr instrumente și bijuterii?",
+            "answer": "Nu. Instrumentele, acele profesionale, cateterele, bijuteriile, consumabilele și modelele sunt asigurate pe durata cursului și sunt incluse în preț."
           }
         ],
-        "fallbackAlt": "Ilustrație cu piercinguri în ureche, nas și limbă"
-      }
+        "fallbackAlt": "Ilustrație cu piercinguri în ureche, nas și limbă",
+        "contactParagraphs": [
+          "Învață de la zero cele mai întâlnite tipuri de piercing, studiază teoria și dobândește prima experiență practică pe modele.",
+          "Lucrezi individual, cu orar flexibil, instrumente profesionale și sprijin după curs.",
+          "Scrie-mi pentru o consultație și pentru a stabili datele care ți se potrivesc."
+        ],
+        "guide": {
+          "benefits": [
+            "4 zile de instruire individuală",
+            "O zi de teorie și 3 zile de practică",
+            "Cele mai întâlnite tipuri de piercing",
+            "Lucru cu ace profesionale și catetere",
+            "Orar flexibil",
+            "Instrumente, consumabile, bijuterii și modele incluse",
+            "Caiet de curs și certificate",
+            "Sprijin după absolvire"
+          ],
+          "price": "Prețul cursului: {price}.",
+          "cardItems": [
+            "Piercinguri uzuale la ureche, față și corp",
+            "Lucru cu ace profesionale și catetere",
+            "Alegerea bijuteriilor potrivite",
+            "Igienă, dezinfecție și sterilizare",
+            "Instrumente, consumabile, bijuterii și modele incluse",
+            "Caiet de curs și certificate tipărite",
+            "Sprijin după absolvire"
+          ],
+          "format": {
+            "title": "Cum se desfășoară cursul",
+            "paragraphs": [
+              "La fiecare ședință lucrezi doar tu cu instructorul. Acesta îți acordă toată atenția.",
+              "Începi cu o lecție detaliată de teorie, apoi realizezi piercinguri pe modele sub supravegherea directă a instructorului.",
+              "Fiecare ședință îți lasă timp pentru a studia zonele planificate, a efectua procedurile și a pune întrebări.",
+              "Stabiliți împreună zilele și orele. Ședințele pot avea loc în zile neconsecutive, în funcție de programul tău de lucru sau de studii.",
+              "Cursul durează patru zile. Dacă un model pentru un anumit piercing nu poate veni la data stabilită, poate fi necesară o a cincea zi.",
+              "Toate ședințele se desfășoară în limba rusă."
+            ]
+          },
+          "audience": {
+            "title": "Cui i se adresează cursul",
+            "intro": "Cursul de bază se adresează începătorilor care vor să învețe o meserie de la zero.",
+            "listIntro": "Cursul ți se potrivește dacă:",
+            "items": [
+              "Nu ai mai studiat piercingul",
+              "Nu ai mai efectuat piercinguri",
+              "Vrei să lucrezi ca specialist în piercing",
+              "Te gândești la o schimbare de carieră",
+              "Vrei să îmbini teoria cu experiența practică",
+              "Preferi instruirea individuală și practica pe modele"
+            ],
+            "after": [
+              "Poți începe fără pregătire prealabilă. Fiecare noțiune este explicată pas cu pas.",
+              "Scopul este să îți formezi o bază teoretică, să cunoști particularitățile diferitelor piercinguri și să dobândești prima experiență practică."
+            ]
+          },
+          "theory": {
+            "title": "Partea teoretică",
+            "intro": "Prima zi este dedicată cunoștințelor necesare pentru efectuarea piercingurilor în siguranță.",
+            "listIntro": "În cadrul lecției studiezi:",
+            "items": [
+              "Noțiuni de anatomie și particularitățile zonelor de piercing",
+              "Tipuri de piercing și particularitățile lor",
+              "Igienă, dezinfecție și sterilizare",
+              "Norme sanitare și reguli de siguranță",
+              "Reguli de asepsie și antisepsie",
+              "Contraindicații pentru piercing",
+              "Posibile complicații și cauzele lor",
+              "Pregătirea postului de lucru pentru procedură",
+              "Consumabile de unică folosință și bariere de protecție",
+              "Tipuri de ace profesionale și utilizările lor",
+              "Tipuri de catetere și utilizările lor",
+              "Alegerea instrumentelor în funcție de piercing",
+              "Tipuri de bijuterii pentru piercing",
+              "Materialele din care sunt fabricate bijuteriile",
+              "Alegerea dimensiunii, grosimii și formei bijuteriei inițiale",
+              "Alegerea bijuteriei în funcție de zonă",
+              "Evaluarea anatomiei individuale",
+              "Marcarea și stabilirea poziției împreună cu clientul",
+              "Principii de bază ale realizării unui piercing",
+              "Montarea bijuteriilor",
+              "Etapele și durata vindecării în funcție de zonă",
+              "Îngrijirea piercingului",
+              "Schimbarea bijuteriei și înlocuirea ei cu una mai scurtă după retragerea edemului inițial",
+              "Cauzele inflamației, migrării și respingerii bijuteriei",
+              "Semne ale complicațiilor care necesită un consult medical",
+              "Comunicarea și consultația cu clientul",
+              "Calcularea prețului procedurilor",
+              "Gestionarea întrebărilor și reclamațiilor",
+              "Fotografierea lucrărilor pentru portofoliu"
+            ],
+            "after": [
+              "Primești un caiet cu notițele de teorie, pe care îl poți consulta și după curs."
+            ]
+          },
+          "schedule": {
+            "title": "Programa pe patru zile",
+            "days": [
+              {
+                "title": "Teorie",
+                "paragraphs": [
+                  "Studiezi anatomia, tipurile de piercing, instrumentele, acele, cateterele și bijuteriile, precum și normele de igienă, sterilizarea, contraindicațiile, vindecarea și îngrijirea.",
+                  "Te familiarizezi cu instrumentele și consumabilele și discuți ordinea etapelor unei proceduri."
+                ]
+              },
+              {
+                "title": "Practică pe modele",
+                "paragraphs": [
+                  "Realizezi primele piercinguri sub îndrumarea directă a instructorului.",
+                  "Evaluezi anatomia modelului, alegi bijuteria, marchezi locul și realizezi piercingul.",
+                  "Instructorul demonstrează etapele principale, explică succesiunea lor și îți supraveghează lucrul."
+                ]
+              },
+              {
+                "title": "Practică pe modele",
+                "paragraphs": [
+                  "Continui să studiezi diferite tipuri de piercing.",
+                  "Lucrezi în zone anatomice diferite cu ace profesionale și catetere. Exersezi alegerea instrumentelor și a bijuteriilor și realizarea piercingurilor.",
+                  "Analizezi cu instructorul erorile tehnice și dificultățile întâlnite."
+                ]
+              },
+              {
+                "title": "Practică și consolidare",
+                "paragraphs": [
+                  "Realizezi pe modele celelalte piercinguri planificate.",
+                  "Consolidezi ce ai învățat, repeți anumite piercinguri dacă sunt disponibile modele și discuți întrebările tale."
+                ]
+              }
+            ],
+            "outro": "Ordinea piercingurilor depinde de disponibilitatea modelelor și de anatomia fiecărei persoane."
+          },
+          "techniques": {
+            "title": "Zone și tipuri de piercing studiate",
+            "zones": [
+              {
+                "title": "Ureche",
+                "items": [
+                  "Lob",
+                  "Helix",
+                  "Flat",
+                  "Conch",
+                  "Tragus",
+                  "Rook",
+                  "Daith"
+                ]
+              },
+              {
+                "title": "Față",
+                "items": [
+                  "Sprânceană",
+                  "Aripa nasului (nostril)",
+                  "Buză"
+                ]
+              },
+              {
+                "title": "Cavitate bucală",
+                "items": [
+                  "Limbă"
+                ]
+              },
+              {
+                "title": "Corp",
+                "items": [
+                  "Buric"
+                ]
+              }
+            ],
+            "after": [
+              "Unele tipuri de piercing pot fi repetate când sunt disponibile modele.",
+              "Pentru fiecare zonă studiezi anatomia, alegerea instrumentelor și a bijuteriei, tehnica de lucru, durata vindecării și îngrijirea."
+            ]
+          },
+          "practice": {
+            "title": "Practică pe modele",
+            "intro": "Toate ședințele practice se desfășoară pe modele, sub supravegherea directă a instructorului. Observi diferențele anatomice, capeți experiență și înveți să comunici cu clienții.",
+            "listIntro": "Parcurgi toate etapele procedurii:",
+            "items": [
+              "Consultația cu clientul",
+              "Evaluarea anatomiei",
+              "Verificarea contraindicațiilor",
+              "Alegerea bijuteriei",
+              "Pregătirea instrumentelor și consumabilelor",
+              "Pregătirea pielii",
+              "Marcarea și confirmarea poziției",
+              "Realizarea piercingului",
+              "Montarea bijuteriei",
+              "Încheierea procedurii",
+              "Fotografierea rezultatului",
+              "Explicarea îngrijirii ulterioare"
+            ],
+            "after": [
+              "Studioul asigură modelele, iar participarea lor este inclusă în preț.",
+              "Poți veni și cu propriile modele, de exemplu prieteni, pentru a urmări ulterior vindecarea.",
+              "La fiecare procedură se ține cont de pregătirea ta, de anatomia modelului și de siguranța acestuia."
+            ]
+          },
+          "included": {
+            "title": "Ce include prețul cursului",
+            "intro": "Nu trebuie să cumperi în avans instrumente, bijuterii sau consumabile.",
+            "listIntro": "Pe durata cursului ai la dispoziție:",
+            "items": [
+              "Instrumente profesionale pentru piercing",
+              "Ace profesionale pentru piercing",
+              "Catetere",
+              "Bijuterii pentru piercinguri noi",
+              "Instrumente pentru montarea bijuteriilor",
+              "Materiale pentru marcaj",
+              "Consumabile de unică folosință",
+              "Dezinfectanți",
+              "Materiale de protecție de tip barieră",
+              "Modele pentru ședințele practice",
+              "Caiet cu notițele cursului",
+              "Certificate nominale tipărite",
+              "Consultații și sprijin după curs"
+            ],
+            "after": [
+              "Nu se percep taxe suplimentare pentru instrumente, bijuterii, consumabile sau modele.",
+              "Dacă ai deja instrumente, le poți aduce. Instructorul îți explică rolul și particularitățile fiecăruia."
+            ]
+          },
+          "certificates": {
+            "title": "Materiale de curs și certificate",
+            "paragraphs": [
+              "Primești un caiet cu notițe detaliate de teorie și recomandări pentru practica independentă.",
+              "La final primești certificate nominale tipărite în română și engleză pentru absolvirea cursului conceput de instructor și a atelierului practic de piercing.",
+              "La cerere, certificatul în română poate fi emis în altă limbă, în funcție de țara în care intenționezi să lucrezi.",
+              "Caietul și certificatele sunt incluse în preț."
+            ]
+          },
+          "support": {
+            "title": "Sprijin după absolvire",
+            "intro": "Instructorul rămâne în legătură cu tine. Îi poți adresa întrebările profesionale care apar când începi să lucrezi independent.",
+            "listIntro": "Poți cere ajutor pentru:",
+            "items": [
+              "Alegerea instrumentelor profesionale",
+              "Selectarea acelor și a cateterelor",
+              "Alegerea bijuteriilor",
+              "Cumpărarea consumabilelor",
+              "Identificarea magazinelor și producătorilor de încredere",
+              "Tehnica diferitelor tipuri de piercing",
+              "Feedback asupra lucrărilor realizate",
+              "Întrebări legate de vindecare",
+              "Analiza greșelilor tehnice și îmbunătățirea lucrărilor"
+            ]
+          }
+        }
+      },
+      "book": "Înscrie-te la curs",
+      "day": "Ziua {day}"
     },
     "certificateSection": {
       "certificates": {
@@ -1236,7 +1667,7 @@
         },
         {
           "question": "Câte zile durează cursul?",
-          "answer": "Cursul de bază pentru tatuatori durează 5 zile, iar cel extins durează 7 zile. Machiajul permanent se studiază în 7 zile, iar piercingul în 3. Fiecare curs începe cu o zi de teorie."
+          "answer": "Cursul de bază pentru tatuatori durează 5 zile, iar cel extins durează 7 zile. Machiajul permanent se studiază în 5 zile, iar piercingul în 4. Fiecare curs începe cu o zi de teorie."
         },
         {
           "question": "Materialele sunt incluse?",
@@ -1256,6 +1687,7 @@
         }
       ]
     },
-    "basicDuration": "5 zile"
+    "basicDuration": "5 zile",
+    "basicSchedule": "1 zi de teorie și 4 zile de practică pe modele umane"
   }
 }
