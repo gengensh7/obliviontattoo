@@ -1,11 +1,10 @@
 'use client'
 
 import Image from 'next/image'
-import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Suspense } from 'react'
 import { routing } from '@/i18n/routing'
-import { scrollToTop } from './scrollToTop'
+import { HeaderLink } from './HeaderLink'
 
 type Props = { locale: string; alt: string }
 
@@ -14,13 +13,9 @@ function LogoLink({ locale, alt, pathname }: Props & { pathname?: string }) {
   const isPermanent = pathname?.split('/').filter(Boolean).at(-1) === 'permanent'
 
   return (
-    <Link
+    <HeaderLink
       href={href}
       data-gtm="nav-home-logo"
-      onNavigate={pathname === href ? (event) => {
-        event.preventDefault()
-        scrollToTop()
-      } : undefined}
     >
       <Image
         src={isPermanent ? '/logo-fucshia.svg' : '/logo.svg'}
@@ -31,7 +26,7 @@ function LogoLink({ locale, alt, pathname }: Props & { pathname?: string }) {
         loading="eager"
         unoptimized
       />
-    </Link>
+    </HeaderLink>
   )
 }
 

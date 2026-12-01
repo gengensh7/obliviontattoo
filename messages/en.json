@@ -72,15 +72,15 @@
     },
     "piercingPageMetadata": {
       "title": "Piercing in Chișinău — prices from 150 MDL | Oblivion Tattoo",
-      "description": "Piercing in Chișinău at Oblivion Tattoo. Earlobe 150 MDL, nostril or tongue 250 MDL, navel 300 MDL. Basic jewelry included. Book online.",
+      "description": "Ear, nose, tongue and navel piercing in Chișinău from 150 MDL. L316 steel jewelry is included. F136 or G23 titanium costs extra. Book online.",
       "openGraphTitle": "Piercing in Chișinău — prices from 150 MDL | Oblivion Tattoo",
-      "openGraphDescription": "Piercing in Chișinău at Oblivion Tattoo. Earlobe 150 MDL, nostril or tongue 250 MDL, navel 300 MDL. Basic jewelry included. Book online.",
+      "openGraphDescription": "Ear, nose, tongue and navel piercing in Chișinău from 150 MDL. L316 steel jewelry is included. F136 or G23 titanium costs extra. Book online.",
       "twitterTitle": "Piercing in Chișinău | Oblivion Tattoo Studio",
-      "twitterDescription": "Piercing in Chișinău at Oblivion Tattoo. Earlobe 150 MDL, nostril or tongue 250 MDL, navel 300 MDL. Basic jewelry included. Book online."
+      "twitterDescription": "Ear, nose, tongue and navel piercing in Chișinău from 150 MDL. L316 steel jewelry is included. F136 or G23 titanium costs extra. Book online."
     },
     "tattooCourse": {
       "title": "Tattoo Artist Course in Chișinău | Oblivion Tattoo",
-      "description": "Learn tattooing in Chișinău for €450. One day of theory and six days on models covering lining, shading, solid fill and colour. Equipment included."
+      "description": "Individual tattoo courses in Chișinău. Choose 5 days for €450 or 7 days for €550. Both include practice on models, equipment and a studio diploma."
     },
     "permanentCourse": {
       "title": "Permanent Makeup Course in Chișinău | Oblivion Tattoo",
@@ -92,11 +92,11 @@
     },
     "coursePageMetadata": {
       "title": "Tattoo & Permanent Makeup Courses in Chișinău | Oblivion Tattoo",
-      "description": "Study tattooing or permanent makeup in Chișinău in 7 days for €450 per course, or piercing in 3 days for €300. Supervised practice and materials included.",
+      "description": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 7 days (€450) and piercing takes 3 days (€300). Practise on models.",
       "openGraphTitle": "Courses for Tattoo Artists and Permanent Makeup Masters | Oblivion Tattoo Academy",
-      "openGraphDescription": "Study tattooing or permanent makeup in Chișinău in 7 days for €450 per course, or piercing in 3 days for €300. Supervised practice and materials included.",
+      "openGraphDescription": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 7 days (€450) and piercing takes 3 days (€300). Practise on models.",
       "twitterTitle": "Tattoo and Permanent Makeup Courses in Chișinău | Oblivion Tattoo",
-      "twitterDescription": "Study tattooing or permanent makeup in Chișinău in 7 days for €450 per course, or piercing in 3 days for €300. Supervised practice and materials included."
+      "twitterDescription": "Tattoo courses in Chișinău run for 5 days (€450) or 7 days (€550). Permanent makeup takes 7 days (€450) and piercing takes 3 days (€300). Practise on models."
     },
     "galleryPageMetadata": {
       "pageLabel": "Page {page}",
@@ -168,7 +168,7 @@
       "close": "Close menu",
       "language": "Choose language",
       "home": "Home",
-      "workingHours": "Daily from 10:00 to 20:30"
+      "workingHours": "Daily from 10:00 to 20:00"
     },
     "heroSection": {
       "cards": {
@@ -198,7 +198,7 @@
     "ourServicesSection": {
       "mainTitle": "Oblivion Tattoo studio in Chișinău",
       "title": "Studio services and courses",
-      "description": "Our artists offer tattoos, piercing and permanent makeup at 65 Tighina Street. Explore their work and book a visit by phone or on Telegram.",
+      "description": "Our artists offer tattoos, piercing and permanent makeup at 65 Tighina Street. Explore their work and book a visit by phone or via Telegram, Viber, WhatsApp, Instagram or Facebook.",
       "cards": [
         {
           "title": "Tattoos",
@@ -466,10 +466,10 @@
         "price": "from 600 lei",
         "description": "We correct faded or poorly executed tattoos. We assess them from photos and during a consultation."
       },
-      "deposit": {
-        "title": "Required booking deposit",
-        "price": "300 lei",
-        "description": "Confirms your appointment and goes towards the tattoo price. Non-refundable if you cancel."
+      "studioConsultation": {
+        "title": "Online consultation",
+        "price": "Free",
+        "description": "An in-person consultation at the studio costs 200 lei. If you get your tattoo with us, that amount goes towards the price of your tattoo."
       },
       "sketches": {
         "title": "Sketches",
@@ -492,12 +492,12 @@
           "description": "Message the artist on Telegram with reference images or a description of the tattoo you want."
         },
         "consultation": {
-          "title": "Free consultation",
+          "title": "Free online consultation",
           "description": "Discuss the size, placement, design and price of your tattoo."
         },
         "booking": {
-          "title": "Confirm your booking",
-          "description": "Choose a date and pay a 300 MDL deposit, which goes towards the cost of your tattoo. The deposit is non-refundable if you cancel."
+          "title": "Book online",
+          "description": "Booking is free. Agree on a date and time for your session with your artist on Telegram."
         }
       },
       "panels": {
@@ -522,14 +522,12 @@
           ]
         },
         "booking": {
-          "title": "How to confirm your booking",
-          "intro": "A <amount>300 MDL</amount> deposit secures your chosen date.",
+          "title": "How to book online",
+          "intro": "You can book your session directly on Telegram.",
           "items": [
-            "Choose a date with your artist.",
-            "Pay the deposit to confirm your booking.",
-            "The deposit counts towards the tattoo price."
-          ],
-          "note": "The deposit is non-refundable if you cancel."
+            "Message your artist with your availability.",
+            "Confirm the date and time of your session."
+          ]
         }
       },
       "telegram": "Message us on Telegram"
@@ -640,7 +638,7 @@
         },
         "jewelry": {
           "title": "Choosing jewelry",
-          "text": "Your piercer can help you choose a shape and size for the placement. Mention any previous reactions to metals."
+          "text": "The piercing price includes L316 surgical steel jewelry. If you prefer titanium, F136 and G23 jewelry are in stock and available for an additional charge."
         }
       },
       "booking": {
@@ -877,11 +875,21 @@
     "contactTitle": "Contact the studio about training",
     "types": {
       "tattoo": {
-        "title": "Tattoo artist course",
-        "summary": "Linework, shading, solid fills and colour with guidance from a tattoo artist.",
-        "theory": "Skin, hygiene, and choosing needles and cartridges",
-        "text": "Study skin, hygiene and how to choose needles and cartridges. Practise outlines, shading, solid fills and colour on models under a tattoo artist’s supervision.",
+        "title": "Basic tattoo artist course",
+        "label": "Basic course",
+        "summary": "Learn the core tattooing techniques from scratch in an intensive one-to-one course.",
+        "schedule": "1 day of theory and 4 days of practice on live models",
+        "techniques": "Linework, solid fills, shading, whip shading and colour",
+        "materials": "Equipment, supplies and models included",
+        "support": "Studio diploma and support after the course",
         "link": "Explore tattooing at the studio"
+      },
+      "tattooExtended": {
+        "title": "Extended tattoo artist course",
+        "label": "Extended course",
+        "summary": "Build confidence in your technique through extended one-to-one practice.",
+        "schedule": "1 day of theory and 6 days of practice on live models",
+        "extraPractice": "Extra practice on the techniques you find most challenging"
       },
       "permanent": {
         "title": "Permanent makeup course",
@@ -912,47 +920,199 @@
       "tattoo": {
         "title": "Tattoo artist course in Chișinău",
         "menu": "Tattoo artist course",
-        "lead": "Learn lining, shading and colour. After the theory session, you’ll practise on models under the guidance of an Oblivion Tattoo artist.",
-        "audience": "The course is suitable for beginners. Start with skin, hygiene and needle selection, then put different tattooing techniques into practice with an artist.",
+        "lead": "Learn tattooing from scratch, one to one, with practice on live models. Master the core techniques, create your first portfolio pieces and build the knowledge to start working professionally.",
         "imageAlt": "Black-and-grey forearm tattoo featuring a katana",
-        "contactTitle": "Book the tattoo artist course",
         "faqTitle": "Tattoo training questions",
-        "program": [
-          {
-            "title": "Skin, hygiene and equipment",
-            "text": "Cover the basics of skin and hygiene, and learn how to choose needles and cartridges."
-          },
-          {
-            "title": "Lining and shading",
-            "text": "Practise outlining and shading on models with guidance from a tattoo artist."
-          },
-          {
-            "title": "Solid fill and colour",
-            "text": "Work on packing solid areas of a design and applying colour during practical sessions."
-          }
-        ],
         "faq": [
           {
-            "question": "Can I start as a complete beginner?",
-            "answer": "Yes. The course begins with skin, hygiene and choosing equipment before you move on to practical work."
+            "question": "How much does tattoo training in Chișinău cost?",
+            "answer": "The basic course is €450 for 5 days and the extended course is €550 for 7 days. Professional requirements vary by country and may include separate hygiene training or permits."
           },
           {
-            "question": "Which techniques will I practise on models?",
-            "answer": "You will practise lining, shading, solid fill and working with colour under the guidance of a tattoo artist."
+            "question": "Can I work independently immediately afterwards?",
+            "answer": "The course gives you foundational knowledge and initial practical experience. Independent work depends on regular practice and meeting professional requirements. Your instructor remains available for feedback."
           },
           {
-            "question": "Do I need to buy a machine, needles or cartridges?",
-            "answer": "The studio provides the equipment and consumables you’ll use during the course."
-          },
-          {
-            "question": "Will an artist supervise the practical sessions?",
-            "answer": "Yes. The practical sessions take place on models under the guidance of a tattoo artist."
-          },
-          {
-            "question": "What document does the studio award?",
-            "answer": "You receive an Oblivion Tattoo studio diploma of completion. It is issued in Romanian and English."
+            "question": "Can I ask for help after training?",
+            "answer": "Yes. Ask about equipment, supplies, technique and workstation setup, or send photos of tattoos and designs for feedback."
           }
-        ]
+        ],
+        "guide": {
+          "benefits": [
+            "Two programs: 5 or 7 days",
+            "One-to-one tuition and flexible dates",
+            "Practice on live models",
+            "All equipment and materials included",
+            "Course workbook and certificates",
+            "Support after the course"
+          ],
+          "from": "Tuition from {price}.",
+          "book": "Book your training",
+          "programs": "Training programs",
+          "language": "Dates are arranged individually. Lessons are taught in Russian.",
+          "day": "Day {day}",
+          "format": {
+            "title": "How training works",
+            "paragraphs": [
+              "You are the only student. Your instructor adapts each lesson to your experience and pace. After a full theory session, you work on live models under supervision.",
+              "We reserve a full day for each lesson so you can finish a tattoo from start to finish. Practical sessions usually take 3 to 6 hours, depending on the design, its size and your pace.",
+              "You agree the dates and times individually. Lessons can be spaced around work or study. All teaching is in Russian."
+            ]
+          },
+          "audience": {
+            "title": "Who the course is for",
+            "paragraphs": [
+              "Start here if you have never held a tattoo machine or if you are a new artist refining your skills. Beginners work through theory and fundamental techniques step by step.",
+              "With experience, you can tackle detailed designs, geometry, armbands, difficult placements or combinations of techniques. Everyone covers the theory in order to fill gaps and build sound working habits."
+            ]
+          },
+          "theory": {
+            "title": "Course theory",
+            "intro": "The first day is devoted entirely to the knowledge you need for safe, professional tattooing.",
+            "outro": "You receive a workbook with course notes to consult when working independently."
+          },
+          "topics": [
+            "Skin structure and pigment placement",
+            "Hygiene, disinfection and sterilisation",
+            "Sanitary standards and safety",
+            "Contraindications",
+            "Possible complications and their causes",
+            "Setting up your workstation",
+            "Single-use materials and barrier protection",
+            "Machine types and adjustments",
+            "Needles, cartridges and their uses",
+            "Pigments and colour",
+            "Client consultation and design approval",
+            "Pricing a tattoo",
+            "Choosing designs for the body’s anatomy",
+            "Preparing and transferring a stencil",
+            "Hand position and tattooing technique",
+            "Linework, solid fill, shading and whip shading",
+            "Aftercare and healing",
+            "Handling client questions and complaints",
+            "Finishing and photographing portfolio work",
+            "Documentation and conditions for independent practice"
+          ],
+          "basic": {
+            "title": "Basic course — 5 days",
+            "intro": "An intensive introduction to core tattooing techniques over a shorter period.",
+            "outro": "You finish with experience working on four tattoos on live models and your first portfolio pieces."
+          },
+          "basicDays": [
+            {
+              "title": "Theory",
+              "text": "Equipment, materials, hygiene, contraindications, clients, workstation setup, tattooing techniques and aftercare."
+            },
+            {
+              "title": "Linework and solid black",
+              "text": "Practise outlines, hand position, depth control and even black fills."
+            },
+            {
+              "title": "Lines, fill and shading",
+              "text": "Build on the previous session with shadows, volume and smooth transitions. Combine techniques in one tattoo."
+            },
+            {
+              "title": "Linework and whip shading",
+              "text": "Combine outlines with textured shadows and gradients."
+            },
+            {
+              "title": "Colour tattoo",
+              "text": "Choose and combine pigments, pack colour evenly and explore how colour behaves on skin."
+            }
+          ],
+          "extended": {
+            "title": "Extended course — 7 days",
+            "intro": "Learn the core techniques with more time to address individual difficulties, consolidate skills and correct technical errors.",
+            "outro": "You gain experience working on six tattoos on live models and create your first professional portfolio pieces."
+          },
+          "extendedDays": [
+            {
+              "title": "Theory",
+              "text": "Study equipment, supplies, hygiene, contraindications, client consultations, workstation setup, techniques and healing."
+            },
+            {
+              "title": "Linework and solid fill",
+              "text": "On the first live model, your instructor completes the first half and explains each step. You complete the second half under supervision."
+            },
+            {
+              "title": "Shading",
+              "text": "Practise volume, soft transitions and gradients by varying shadow density and contrast."
+            },
+            {
+              "title": "Whip shading and fine lines",
+              "text": "Create textured shadows, fine outlines and small details."
+            },
+            {
+              "title": "Individual practical session",
+              "text": "Your instructor selects a design based on earlier sessions and revisits the techniques you need explained or practised again."
+            },
+            {
+              "title": "Consolidation and individual practice",
+              "text": "Depending on your progress, tackle geometry, detail, difficult placements or several techniques together. Address gaps and build confidence working independently."
+            },
+            {
+              "title": "Colour tattoo",
+              "text": "Select and combine pigments, pack colour and create colour transitions."
+            }
+          ],
+          "practice": {
+            "title": "Practice on live models",
+            "paragraphs": [
+              "Every practical session takes place on real skin under supervision. You gain experience interacting with clients from the start.",
+              "Prepare the workstation and skin, transfer the design, tattoo, finish and photograph the piece, then discuss aftercare with the client.",
+              "Models are provided and included. You may bring someone you know to follow healing and assess your result. Designs are sized and selected to suit your current skills."
+            ]
+          },
+          "included": {
+            "title": "What tuition includes",
+            "intro": "You can start without buying a machine, equipment or supplies.",
+            "outro": "There are no extra charges for equipment, supplies or models. Bring your own machine or equipment if you wish. Your instructor can help you adjust it and advise on future use."
+          },
+          "supplies": [
+            "Professional tattoo machines",
+            "Needles and cartridges",
+            "Black and colour pigments",
+            "Stencil transfer materials",
+            "Disposable supplies",
+            "Disinfectants",
+            "Barrier protection",
+            "Fully equipped workstation",
+            "Live models",
+            "Workbook with course notes",
+            "Printed certificates",
+            "Advice and support after training"
+          ],
+          "certificates": {
+            "title": "Learning materials and certificates",
+            "paragraphs": [
+              "Your workbook contains detailed theory notes and recommendations for independent work.",
+              "You receive personalised printed certificates in Romanian and English for completing the instructor’s professional course and practical tattoo masterclass.",
+              "An additional certificate in another language is available on request. The workbook and certificates are included."
+            ]
+          },
+          "support": {
+            "title": "Support after training",
+            "intro": "Your instructor remains available for advice as you develop professionally.",
+            "outro": "The aim is to help you take your first steps towards independent work."
+          },
+          "help": [
+            "Choosing your first machine",
+            "Buying equipment and supplies",
+            "Recommended shops and manufacturers",
+            "Tattoo technique advice",
+            "Feedback on tattoos and designs",
+            "Setting up your workstation",
+            "Room and workstation rentals"
+          ],
+          "closing": {
+            "title": "Take your first step towards becoming a tattoo artist",
+            "paragraphs": [
+              "Choose a program, learn the core techniques and work on live models with an instructor.",
+              "Train one to one with flexible dates, professional equipment and ongoing support.",
+              "Get in touch for advice, help choosing a program and available dates."
+            ]
+          }
+        }
       },
       "permanent": {
         "title": "Permanent makeup course in Chișinău",
@@ -1072,11 +1232,11 @@
         },
         {
           "question": "How much does tattoo training cost in Chișinău?",
-          "answer": "The tattoo course at Oblivion Tattoo costs €450. The separate permanent makeup course costs €450 and the piercing course costs €300."
+          "answer": "The basic tattoo course costs €450 and the extended course costs €550. The permanent makeup course is €450 and the piercing course is €300."
         },
         {
           "question": "How long is each course?",
-          "answer": "Tattooing and permanent makeup each take 7 days. Piercing takes 3 days. Each course includes one day of theory."
+          "answer": "The basic tattoo course lasts 5 days and the extended course lasts 7. Permanent makeup takes 7 days and piercing takes 3. Each course starts with one day of theory."
         },
         {
           "question": "Are materials included?",
@@ -1095,6 +1255,7 @@
           "answer": "To enrol, message the studio on Telegram with your course choice and preferred dates. The studio will arrange the schedule with you."
         }
       ]
-    }
+    },
+    "basicDuration": "5 days"
   }
 }

@@ -1,10 +1,10 @@
 'use client'
 
 import { ChevronDown } from 'lucide-react'
-import Link from 'next/link'
 import { useEffect, useId, useRef, useState } from 'react'
 import { cn } from '@/lib/utils'
 import type { GooeyNavItem } from './GooeyNav'
+import { HeaderLink } from './HeaderLink'
 
 export function CourseDropdown({ catalog, items, activeCoursePath, active }: {
   catalog: GooeyNavItem
@@ -60,7 +60,7 @@ export function CourseDropdown({ catalog, items, activeCoursePath, active }: {
         if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false)
       }}
     >
-      <Link
+      <HeaderLink
         href={catalog.href}
         aria-current={catalog.destination === activeCoursePath && !open ? 'page' : undefined}
         data-gtm="nav-link"
@@ -72,7 +72,7 @@ export function CourseDropdown({ catalog, items, activeCoursePath, active }: {
         onClick={() => setOpen(false)}
       >
         {catalog.label}
-      </Link>
+      </HeaderLink>
       <button
         ref={triggerRef}
         type="button"
@@ -101,7 +101,7 @@ export function CourseDropdown({ catalog, items, activeCoursePath, active }: {
             const active = destination === activeCoursePath
             return (
               <li key={destination}>
-                <Link
+                <HeaderLink
                   href={href}
                   aria-current={active ? 'page' : undefined}
                   data-gtm="nav-link"
@@ -116,7 +116,7 @@ export function CourseDropdown({ catalog, items, activeCoursePath, active }: {
                   )}
                 >
                   {label}
-                </Link>
+                </HeaderLink>
               </li>
             )
           })}

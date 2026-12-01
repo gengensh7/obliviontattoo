@@ -2,7 +2,6 @@
 
 import { ArrowUpRight, ChevronDown, Menu, Phone, X } from 'lucide-react'
 import Image from 'next/image'
-import Link from 'next/link'
 import { useSelectedLayoutSegments } from 'next/navigation'
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
@@ -12,6 +11,7 @@ import { getPathname } from '@/i18n/navigation'
 import { CONTACT_INSTAGRAM, CONTACT_PHONE, CONTACT_TELEGRAM, CONTACT_VIBER, CONTACT_WHATSAPP } from '@/lib/contactLinks'
 import { cn } from '@/lib/utils'
 import type { GooeyNavItem } from './GooeyNav'
+import { HeaderLink } from './HeaderLink'
 import { LangSwitcher } from './LangSwitcher'
 import { scrollToTop } from './scrollToTop'
 
@@ -53,7 +53,7 @@ type MobileMenuProps = {
   }
 }
 
-function MobileNavigation({ locale, links, courseLinks, labels, onHomeReselect }: MobileMenuProps & { onHomeReselect: () => void }) {
+function MobileNavigation({ locale, links, courseLinks, labels, onReselect }: MobileMenuProps & { onReselect: () => void }) {
   const segments = useSelectedLayoutSegments().filter((segment) => !segment.startsWith('('))
   const currentPath = '/' + segments.join('/')
   const activeSection = segments.length ? '/' + segments[0] : '/'
@@ -87,15 +87,16 @@ function MobileNavigation({ locale, links, courseLinks, labels, onHomeReselect }
                           return (
                             <li key={destination}>
                               <SheetClose asChild>
-                                <Link
+                                <HeaderLink
                                   href={courseHref}
+                                  onReselect={onReselect}
                                   aria-current={current ? 'page' : undefined}
                                   data-gtm="nav-link"
                                   data-gtm-destination={destination}
                                   className={cn(navRow, 'text-sm', current ? activeRow : idleRow)}
                                 >
                                   {courseLabel}
-                                </Link>
+                                </HeaderLink>
                               </SheetClose>
                             </li>
                           )
@@ -106,19 +107,16 @@ function MobileNavigation({ locale, links, courseLinks, labels, onHomeReselect }
                 </Accordion>
               ) : (
                 <SheetClose asChild>
-                  <Link
+                  <HeaderLink
                     href={getPathname({ locale, href })}
-                    onNavigate={href === '/' && currentPath === '/' ? (event) => {
-                      event.preventDefault()
-                      onHomeReselect()
-                    } : undefined}
+                    onReselect={onReselect}
                     aria-current={href === currentPath ? 'page' : undefined}
                     data-gtm={href === '/' ? 'nav-home' : href === '/contacts' ? 'nav-contacts' : 'nav-link'}
                     data-gtm-destination={href === '/' ? undefined : href}
                     className={cn(navRow, active ? activeRow : idleRow)}
                   >
                     {label}
-                  </Link>
+                  </HeaderLink>
                 </SheetClose>
               )}
             </li>
@@ -131,7 +129,7 @@ function MobileNavigation({ locale, links, courseLinks, labels, onHomeReselect }
 
 export default function MobileMenu({ locale, links, courseLinks, labels }: MobileMenuProps) {
   const [open, setOpen] = useState(false)
-  const scrollHomeOnClose = useRef(false)
+  const scrollOnClose = useRef(false)
 
   useEffect(() => {
     if (!open) return
@@ -156,8 +154,8 @@ export default function MobileMenu({ locale, links, courseLinks, labels }: Mobil
         <SheetContent
           side="left"
           onCloseAutoFocus={() => {
-            if (!scrollHomeOnClose.current) return
-            scrollHomeOnClose.current = false
+            if (!scrollOnClose.current) return
+            scrollOnClose.current = false
             requestAnimationFrame(scrollToTop)
           }}
           className="mobile-menu-drawer h-dvh max-w-100 gap-0 border-white/10 text-zinc-100 shadow-xl shadow-black/30 transition-none sm:max-w-100 lg:hidden"
@@ -181,7 +179,7 @@ export default function MobileMenu({ locale, links, courseLinks, labels }: Mobil
                 links={links}
                 courseLinks={courseLinks}
                 labels={labels}
-                onHomeReselect={() => { scrollHomeOnClose.current = true }}
+                onReselect={() => { scrollOnClose.current = true }}
               />
             </Suspense>
 

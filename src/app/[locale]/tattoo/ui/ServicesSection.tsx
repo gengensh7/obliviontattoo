@@ -117,13 +117,13 @@ export const ServicesSection = async () => {
               )
             },
             {
-              id: 'deposit',
+              id: 'studio-consultation',
               className: 'lg:col-span-5',
               content: (
                 <ServicePrice
-                  title={t('deposit.title')}
-                  price={t('deposit.price')}
-                  description={t('deposit.description')}
+                  title={t('studioConsultation.title')}
+                  price={t('studioConsultation.price')}
+                  description={t('studioConsultation.description')}
                 />
               )
             },

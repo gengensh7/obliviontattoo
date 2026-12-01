@@ -20,9 +20,7 @@ export const AboutSection = async () => {
       content: (
         <div key={step} className="flex flex-1 flex-col gap-3">
           <p className="text-base/relaxed text-zinc-300">
-            {t.rich(`panels.${step}.intro`, {
-              amount: (value) => <strong className="font-semibold text-brand-red">{value}</strong>
-            })}
+            {t(`panels.${step}.intro`)}
           </p>
           <ul className="flex flex-1 flex-col divide-y divide-white/10 border-y border-white/10">
             {items.map((item) => (
@@ -32,7 +30,6 @@ export const AboutSection = async () => {
               </li>
             ))}
           </ul>
-          {step === 'booking' && <p className="text-sm/relaxed text-zinc-300">{t('panels.booking.note')}</p>}
         </div>
       ),
       inlineContent: step === 'idea' && (

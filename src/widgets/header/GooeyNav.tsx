@@ -36,10 +36,10 @@ SOFTWARE.
 */
 
 import { ChevronDown } from 'lucide-react'
-import Link from 'next/link'
 import { useLayoutEffect, useRef, useSyncExternalStore } from 'react'
 import { CourseDropdown } from './CourseDropdown'
 import GlassSurface from './GlassSurface'
+import { HeaderLink } from './HeaderLink'
 
 export type GooeyNavItem = {
   href: string
@@ -721,7 +721,7 @@ export default function GooeyNav({ items, activeIndex, courseLinks, activeCourse
                 {destination === '/course' ? (
                   <CourseDropdown catalog={{ href, destination, label }} items={courseLinks} activeCoursePath={activeCoursePath} active={active} />
                 ) : (
-                  <Link
+                  <HeaderLink
                     href={href}
                     aria-current={active ? 'page' : undefined}
                     data-gtm={destination === '/contacts' ? 'nav-contacts' : 'nav-link'}
@@ -731,7 +731,7 @@ export default function GooeyNav({ items, activeIndex, courseLinks, activeCourse
                     }`}
                   >
                     {label}
-                  </Link>
+                  </HeaderLink>
                 )}
               </li>
             )

@@ -22,7 +22,7 @@ export function buildLocalBusinessJsonLd() {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
         opens: '10:00',
-        closes: '20:30'
+        closes: '20:00'
       }
     ],
     address: {
@@ -100,43 +100,40 @@ export async function buildPermanentMakeupServiceJsonLd(locale: string) {
   }
 }
 
-export async function buildCoursesJsonLd(locale: string) {
-  const t = await getTranslations({ locale, namespace: 'coursesPage.types' })
-  return courses.map(({ key, price }) => {
-    const url = localizedUrl(locale, `/course#${key}-course`)
-    return {
-      '@context': 'https://schema.org',
-      '@type': 'Course',
-      '@id': url,
-      url,
-      name: t(`${key}.title`),
-      description: t(`${key}.text`),
-      provider: { '@id': businessId },
-      offers: { '@type': 'Offer', price, priceCurrency: 'EUR', url }
-    }
-  })
+function courseProgramsJsonLd(locale: string, course: Course, t: (key: string) => string) {
+  const url = localizedUrl(locale, course.path)
+  return course.programs.map(({ key, price }) => ({
+    '@type': 'Course',
+    '@id': course.key === 'tattoo' ? `${url}#${key}` : `${url}#course`,
+    url,
+    name: t(`types.${key}.title`),
+    description: t(`types.${key}.summary`),
+    inLanguage: locale,
+    provider: { '@id': businessId },
+    offers: { '@type': 'Offer', price, priceCurrency: 'EUR', url }
+  }))
 }
 
-export function buildCoursePageJsonLd(locale: string, course: Course, title: string, description: string, catalogLabel: string, courseLabel: string) {
+export async function buildCoursesJsonLd(locale: string) {
+  const t = await getTranslations({ locale, namespace: 'coursesPage' })
+  return {
+    '@context': 'https://schema.org',
+    '@graph': courses.flatMap(course => courseProgramsJsonLd(locale, course, t))
+  }
+}
+
+export async function buildCoursePageJsonLd(locale: string, course: Course) {
+  const t = await getTranslations({ locale, namespace: 'coursesPage' })
   const url = localizedUrl(locale, course.path)
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      {
-        '@type': 'Course',
-        '@id': `${url}#course`,
-        url,
-        name: title,
-        description,
-        inLanguage: locale,
-        provider: { '@id': businessId },
-        offers: { '@type': 'Offer', price: course.price, priceCurrency: 'EUR', url }
-      },
+      ...courseProgramsJsonLd(locale, course, t),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: catalogLabel, item: localizedUrl(locale, '/course') },
-          { '@type': 'ListItem', position: 2, name: courseLabel, item: url }
+          { '@type': 'ListItem', position: 1, name: t('details.catalog'), item: localizedUrl(locale, '/course') },
+          { '@type': 'ListItem', position: 2, name: t(`details.${course.key}.menu`), item: url }
         ]
       }
     ]

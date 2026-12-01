@@ -128,7 +128,7 @@ export async function ContactsHero() {
               <div className="grid content-start gap-1">
                 <dt className="text-xs/5 font-medium tracking-wide text-zinc-400 uppercase">{studio('workingHours.title')}</dt>
                 <dd className="font-medium">
-                  {studio('workingHours.time')} <span className="whitespace-nowrap tabular-nums">10:00–20:30</span>
+                  {studio('workingHours.time')} <span className="whitespace-nowrap tabular-nums">10:00–20:00</span>
                 </dd>
                 <dd className="text-sm/relaxed text-zinc-400">{t('panel.byAppointment')}</dd>
               </div>

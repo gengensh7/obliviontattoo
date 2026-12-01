@@ -72,15 +72,15 @@
     },
     "piercingPageMetadata": {
       "title": "Piercing în Chișinău — prețuri de la 150 MDL | Oblivion Tattoo",
-      "description": "Piercing în Chișinău la Oblivion Tattoo. Lobul urechii 150 MDL, nară sau limbă 250 MDL, buric 300 MDL. Bijuteria de bază este inclusă. Programări online.",
+      "description": "Piercing la ureche, nas, limbă și buric în Chișinău, de la 150 MDL. Bijuterie din oțel L316 inclusă, titan F136 sau G23 contra cost. Programări online.",
       "openGraphTitle": "Piercing în Chișinău — prețuri de la 150 MDL | Oblivion Tattoo",
-      "openGraphDescription": "Piercing în Chișinău la Oblivion Tattoo. Lobul urechii 150 MDL, nară sau limbă 250 MDL, buric 300 MDL. Bijuteria de bază este inclusă. Programări online.",
+      "openGraphDescription": "Piercing la ureche, nas, limbă și buric în Chișinău, de la 150 MDL. Bijuterie din oțel L316 inclusă, titan F136 sau G23 contra cost. Programări online.",
       "twitterTitle": "Piercing în Chișinău | Studioul Oblivion Tattoo",
-      "twitterDescription": "Piercing în Chișinău la Oblivion Tattoo. Lobul urechii 150 MDL, nară sau limbă 250 MDL, buric 300 MDL. Bijuteria de bază este inclusă. Programări online."
+      "twitterDescription": "Piercing la ureche, nas, limbă și buric în Chișinău, de la 150 MDL. Bijuterie din oțel L316 inclusă, titan F136 sau G23 contra cost. Programări online."
     },
     "tattooCourse": {
       "title": "Curs de tatuaje în Chișinău | Oblivion Tattoo",
-      "description": "Învață să tatuezi în Chișinău pentru 450 €. O zi de teorie și șase zile de practică pe modele. Contur, umbre, umplere și culoare. Echipament inclus."
+      "description": "Cursuri individuale de tatuaj în Chișinău. Alege cursul de bază de 5 zile la 450 € sau cel extins de 7 zile la 550 €. Practică pe modele, echipament și diplomă."
     },
     "permanentCourse": {
       "title": "Curs de machiaj permanent în Chișinău | Oblivion Tattoo",
@@ -92,11 +92,11 @@
     },
     "coursePageMetadata": {
       "title": "Cursuri de tatuaj și machiaj permanent în Chișinău | Oblivion Tattoo",
-      "description": "Cursuri de tatuaj și machiaj permanent în Chișinău: 7 zile și 450 € fiecare. Piercing: 3 zile, 300 €. Practică pe modele și materiale incluse.",
+      "description": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 7 zile (450 €) și piercing în 3 zile (300 €), cu practică pe modele.",
       "openGraphTitle": "Cursuri pentru artiști tatuatori și specialiști în machiaj permanent | Oblivion Tattoo Academy",
-      "openGraphDescription": "Cursuri de tatuaj și machiaj permanent în Chișinău: 7 zile și 450 € fiecare. Piercing: 3 zile, 300 €. Practică pe modele și materiale incluse.",
+      "openGraphDescription": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 7 zile (450 €) și piercing în 3 zile (300 €), cu practică pe modele.",
       "twitterTitle": "Cursuri de tatuaj și machiaj permanent în Chișinău | Oblivion Tattoo",
-      "twitterDescription": "Cursuri de tatuaj și machiaj permanent în Chișinău: 7 zile și 450 € fiecare. Piercing: 3 zile, 300 €. Practică pe modele și materiale incluse."
+      "twitterDescription": "Cursuri de tatuaj în Chișinău de 5 zile (450 €) sau 7 zile (550 €). Machiaj permanent în 7 zile (450 €) și piercing în 3 zile (300 €), cu practică pe modele."
     },
     "galleryPageMetadata": {
       "pageLabel": "Pagina {page}",
@@ -168,7 +168,7 @@
       "close": "Închide meniul",
       "language": "Alege limba",
       "home": "Acasă",
-      "workingHours": "Zilnic între 10:00 și 20:30"
+      "workingHours": "Zilnic între 10:00 și 20:00"
     },
     "heroSection": {
       "cards": {
@@ -198,7 +198,7 @@
     "ourServicesSection": {
       "mainTitle": "Studio de tatuaje Oblivion Tattoo în Chișinău",
       "title": "Servicii și cursuri",
-      "description": "Facem tatuaje, piercing și machiaj permanent pe strada Tighina 65. Vezi lucrările artiștilor noștri și contactează-ne prin telefon sau Telegram pentru o programare.",
+      "description": "Facem tatuaje, piercing și machiaj permanent pe strada Tighina 65. Vezi lucrările artiștilor noștri și contactează-ne pentru o programare prin telefon sau pe Telegram, Viber, WhatsApp, Instagram ori Facebook.",
       "cards": [
         {
           "title": "Tatuaje",
@@ -466,10 +466,10 @@
         "price": "de la 600 lei",
         "description": "Corectăm tatuaje decolorate sau nereușite. Evaluăm după fotografii și la consultație."
       },
-      "deposit": {
-        "title": "Avans obligatoriu la programare",
-        "price": "300 lei",
-        "description": "Confirmă programarea și este inclus în prețul tatuajului. Nu se rambursează în caz de anulare."
+      "studioConsultation": {
+        "title": "Consultație online",
+        "price": "Gratuită",
+        "description": "Consultația la studio costă 200 de lei. Dacă îți faci tatuajul la noi, suma se scade din prețul tatuajului."
       },
       "sketches": {
         "title": "Schițe",
@@ -492,12 +492,12 @@
           "description": "Scrie-i artistului pe Telegram, trimite imagini de referință sau descrie tatuajul dorit."
         },
         "consultation": {
-          "title": "Consultație gratuită",
+          "title": "Consultație online gratuită",
           "description": "Discută despre dimensiune, amplasare, schiță și costul tatuajului."
         },
         "booking": {
-          "title": "Confirmă programarea",
-          "description": "Alege o dată și achită un avans de 300 de lei, inclus în prețul tatuajului. În caz de anulare, avansul nu se restituie."
+          "title": "Programează-te online",
+          "description": "Programarea este gratuită. Stabilește data și ora ședinței cu artistul pe Telegram."
         }
       },
       "panels": {
@@ -522,14 +522,12 @@
           ]
         },
         "booking": {
-          "title": "Cum confirmi programarea",
-          "intro": "Un avans de <amount>300 de lei</amount> rezervă data aleasă.",
+          "title": "Cum te programezi online",
+          "intro": "Te poți programa direct pe Telegram.",
           "items": [
-            "Alege data cu artistul.",
-            "Achită avansul pentru a confirma programarea.",
-            "Avansul se scade din prețul total al tatuajului."
-          ],
-          "note": "În caz de anulare, avansul nu se restituie."
+            "Scrie-i artistului când îți este convenabil să vii.",
+            "Stabiliți împreună data și ora ședinței."
+          ]
         }
       },
       "telegram": "Scrie-ne pe Telegram"
@@ -640,7 +638,7 @@
         },
         "jewelry": {
           "title": "Alegerea bijuteriei",
-          "text": "Specialistul te ajută să alegi forma și dimensiunea potrivite. Spune-i dacă ai avut reacții la anumite metale."
+          "text": "Prețul piercingului include o bijuterie din oțel chirurgical L316. Dacă preferi titanul, avem în stoc bijuterii F136 și G23, disponibile contra cost."
         }
       },
       "booking": {
@@ -877,11 +875,21 @@
     "contactTitle": "Contact pentru înscrieri",
     "types": {
       "tattoo": {
-        "title": "Curs de tatuaj",
-        "summary": "Contur, umbre și umplere cu negru sau culoare, sub îndrumarea unui tatuator.",
-        "theory": "Piele, igienă, alegerea acelor și cartușelor",
-        "text": "La teorie studiezi pielea, igiena și alegerea acelor și cartușelor. Pe modele exersezi conturul, umbrirea și umplerea cu negru sau culoare sub îndrumarea unui tatuator.",
+        "title": "Curs de bază pentru tatuatori",
+        "label": "Curs de bază",
+        "summary": "Înveți de la zero tehnicile de bază ale tatuajului într-un curs intensiv, cu îndrumare individuală.",
+        "schedule": "1 zi de teorie și 4 zile de practică pe modele umane",
+        "techniques": "Contur, umplere, umbre, whip shading și culoare",
+        "materials": "Echipamentul, consumabilele și practica pe modele sunt incluse",
+        "support": "Diplomă și sprijin după curs",
         "link": "Tatuaje realizate în studio"
+      },
+      "tattooExtended": {
+        "title": "Curs extins pentru tatuatori",
+        "label": "Curs extins",
+        "summary": "Îți aprofundezi tehnica și îți consolidezi deprinderile prin mai multă practică individuală cu instructorul.",
+        "schedule": "1 zi de teorie și 6 zile de practică pe modele umane",
+        "extraPractice": "Exerciții suplimentare pentru tehnicile care îți dau dificultăți"
       },
       "permanent": {
         "title": "Curs de machiaj permanent",
@@ -912,47 +920,199 @@
       "tattoo": {
         "title": "Curs de tatuaje în Chișinău",
         "menu": "Curs de tatuaje",
-        "lead": "Înveți să lucrezi cu linii, umbre și culoare. După teorie, exersezi pe modele sub îndrumarea unui artist tatuator de la Oblivion Tattoo.",
-        "audience": "Cursul se adresează celor care vor să învețe să tatueze de la zero. Începi cu particularitățile pielii și alegerea instrumentelor, apoi exersezi diverse tehnici alături de un tatuator.",
+        "lead": "Învață să tatuezi de la zero, individual, cu practică pe modele umane. Vei deprinde tehnicile de bază, vei realiza primele lucrări pentru portofoliu și vei dobândi cunoștințele necesare pentru începutul carierei.",
         "imageAlt": "Tatuaj alb-negru cu o katana pe antebraț",
-        "contactTitle": "Înscrie-te la cursul de tatuaje",
         "faqTitle": "Întrebări despre cursul de tatuaje",
-        "program": [
-          {
-            "title": "Pielea, igiena și instrumentele",
-            "text": "Înveți despre particularitățile pielii, regulile de bază ale igienei și alegerea acelor și a cartușelor."
-          },
-          {
-            "title": "Contur și umbre",
-            "text": "Exersezi liniile de contur și trecerile dintre umbre pe modele, cu îndrumarea unui artist tatuator."
-          },
-          {
-            "title": "Umplere uniformă și culoare",
-            "text": "La practică înveți să acoperi uniform zonele desenului și să lucrezi cu pigmenți colorați."
-          }
-        ],
         "faq": [
           {
-            "question": "Pot începe fără experiență în tatuaje?",
-            "answer": "Da. Înveți întâi despre piele, igienă și alegerea instrumentelor, apoi treci la practică."
+            "question": "Cât costă cursul de tatuaj în Chișinău?",
+            "answer": "Cursul de bază costă 450 € pentru 5 zile, iar cel extins 550 € pentru 7 zile. Cerințele profesionale diferă în funcție de țară și pot include cursuri de igienă sau autorizații suplimentare."
           },
           {
-            "question": "Ce tehnici exersez pe modele?",
-            "answer": "Exersezi conturul, umbrele, umplerea uniformă și lucrul cu culoarea sub îndrumarea tatuatorului."
+            "question": "Pot lucra independent imediat după curs?",
+            "answer": "Cursul îți oferă bazele și prima experiență practică. Dezvoltarea depinde de exercițiu regulat și respectarea cerințelor profesionale. Instructorul rămâne disponibil pentru feedback."
           },
           {
-            "question": "Trebuie să cumpăr o mașină de tatuat, ace sau cartușe?",
-            "answer": "Studioul pune la dispoziție echipamentul și consumabilele folosite pe durata cursului."
-          },
-          {
-            "question": "Mă îndrumă un tatuator la ședințele de practică?",
-            "answer": "Da. Lucrezi pe modele sub îndrumarea unui artist tatuator."
-          },
-          {
-            "question": "Ce document eliberează studioul?",
-            "answer": "Primești o diplomă Oblivion Tattoo care confirmă absolvirea cursului, redactată în română și engleză."
+            "question": "Pot cere ajutor după curs?",
+            "answer": "Da. Poți întreba despre echipament, consumabile, tehnică și post de lucru sau poți trimite fotografii și schițe pentru recomandări."
           }
-        ]
+        ],
+        "guide": {
+          "benefits": [
+            "Două programe: 5 sau 7 zile",
+            "Lecții individuale și program flexibil",
+            "Practică pe modele umane",
+            "Toate materialele și echipamentele incluse",
+            "Caiet de curs și certificate",
+            "Sprijin după curs"
+          ],
+          "from": "Costul cursului pornește de la {price}.",
+          "book": "Înscrie-te la curs",
+          "programs": "Programe de studiu",
+          "language": "Programul se stabilește individual. Lecțiile se desfășoară în limba rusă.",
+          "day": "Ziua {day}",
+          "format": {
+            "title": "Cum se desfășoară cursul",
+            "paragraphs": [
+              "Ești singurul cursant. Instructorul adaptează fiecare lecție la experiența și ritmul tău. După o zi de teorie lucrezi pe modele umane sub îndrumarea sa.",
+              "Rezervăm o zi întreagă pentru fiecare lecție ca să poți termina tatuajul. Practica durează de obicei între 3 și 6 ore, în funcție de mărimea și dificultatea schiței și de ritmul tău.",
+              "Stabilim împreună zilele și orele. Poți lăsa pauze între lecții pentru muncă sau studii. Predarea se face în rusă."
+            ]
+          },
+          "audience": {
+            "title": "Cui i se adresează cursul",
+            "paragraphs": [
+              "Cursul este potrivit atât dacă nu ai ținut niciodată o mașină de tatuat, cât și dacă ești la început de carieră. Ca începător, parcurgi treptat teoria și tehnicile fundamentale.",
+              "Dacă ai experiență, poți lucra schițe detaliate, geometrie, brățări, zone dificile sau combinații de tehnici. Toți cursanții parcurg teoria sistematic pentru a acoperi lacunele și a forma deprinderi profesionale."
+            ]
+          },
+          "theory": {
+            "title": "Teoria cursului",
+            "intro": "Prima zi este dedicată integral noțiunilor necesare pentru a lucra sigur și profesionist.",
+            "outro": "Primești un caiet cu notițe pe care îl poți consulta și când lucrezi independent."
+          },
+          "topics": [
+            "Structura pielii și introducerea pigmentului",
+            "Igienă, dezinfecție și sterilizare",
+            "Norme sanitare și siguranță",
+            "Contraindicații",
+            "Complicații posibile și cauzele lor",
+            "Pregătirea postului de lucru",
+            "Consumabile de unică folosință și protecție de barieră",
+            "Tipuri de aparate și reglaje",
+            "Ace, cartușe și utilizarea lor",
+            "Pigmenți și culoare",
+            "Consultația și aprobarea schiței",
+            "Calculul prețului",
+            "Alegerea desenului în funcție de anatomie",
+            "Pregătirea și transferul șablonului",
+            "Poziția mâinii și tehnica tatuării",
+            "Contur, umplere, umbre și whip shading",
+            "Îngrijire și vindecare",
+            "Întrebări și reclamații ale clienților",
+            "Finalizarea și fotografierea lucrării",
+            "Documentația și condițiile activității independente"
+          ],
+          "basic": {
+            "title": "Programul de bază — 5 zile",
+            "intro": "Un curs intensiv pentru începători care doresc să deprindă tehnicile de bază într-un timp mai scurt.",
+            "outro": "La final ai experiența a patru tatuaje pe modele umane și primele lucrări pentru portofoliu."
+          },
+          "basicDays": [
+            {
+              "title": "Teorie",
+              "text": "Echipament, materiale, igienă, contraindicații, relația cu clienții, postul de lucru, tehnici și îngrijire."
+            },
+            {
+              "title": "Contur și umplere",
+              "text": "Exersezi liniile, poziția mâinii, controlul adâncimii și umplerea uniformă cu negru."
+            },
+            {
+              "title": "Contur, umplere și umbre",
+              "text": "Consolidezi tehnicile și adaugi volum și treceri line într-un singur tatuaj."
+            },
+            {
+              "title": "Contur și whip shading",
+              "text": "Exersezi liniile, umbrele texturate și degradeurile."
+            },
+            {
+              "title": "Tatuaj color",
+              "text": "Alegi și combini pigmenții și exersezi umplerea uniformă cu culoare."
+            }
+          ],
+          "extended": {
+            "title": "Programul extins — 7 zile",
+            "intro": "Înveți tehnicile de bază cu mai mult timp pentru dificultățile individuale, consolidare și corectarea greșelilor.",
+            "outro": "Lucrezi la șase tatuaje pe modele umane și realizezi primele lucrări pentru portofoliul profesional."
+          },
+          "extendedDays": [
+            {
+              "title": "Teorie",
+              "text": "Studiezi echipamentul, materialele, igiena, contraindicațiile, relația cu clienții, postul de lucru, tehnicile și vindecarea."
+            },
+            {
+              "title": "Contur și umplere",
+              "text": "Pe primul model, instructorul realizează prima jumătate și explică fiecare etapă. Tu termini a doua jumătate sub îndrumare."
+            },
+            {
+              "title": "Umbre",
+              "text": "Exersezi volumul, tranzițiile fine și degradeurile variind densitatea și contrastul."
+            },
+            {
+              "title": "Whip shading și contur fin",
+              "text": "Creezi umbre texturate, linii fine și detalii mici."
+            },
+            {
+              "title": "Practică individuală",
+              "text": "Schița este aleasă după rezultatele anterioare pentru a relua tehnicile care cer explicații și exercițiu."
+            },
+            {
+              "title": "Consolidare și practică individuală",
+              "text": "În funcție de progres lucrezi geometrie, detalii, zone dificile sau tehnici combinate. Îți completezi cunoștințele și capeți încredere."
+            },
+            {
+              "title": "Tatuaj color",
+              "text": "Alegi și combini pigmenții, exersezi umplerea compactă și trecerile de culoare."
+            }
+          ],
+          "practice": {
+            "title": "Practică pe modele umane",
+            "paragraphs": [
+              "Toate ședințele practice se desfășoară pe piele reală, sub îndrumare. Înveți de la început să comunici cu clienții.",
+              "Pregătești postul și pielea, transferi schița, tatuezi, finalizezi și fotografiezi lucrarea, apoi explici îngrijirea.",
+              "Modelele sunt asigurate și incluse. Poți veni cu o persoană cunoscută pentru a urmări vindecarea și rezultatul. Mărimea și dificultatea schiței se adaptează nivelului tău."
+            ]
+          },
+          "included": {
+            "title": "Ce include prețul",
+            "intro": "Nu trebuie să cumperi aparat, echipamente sau consumabile înainte de curs.",
+            "outro": "Nu plătești suplimentar pentru echipament, consumabile sau modele. Poți aduce aparatul propriu pentru ajutor la reglaje și recomandări de utilizare."
+          },
+          "supplies": [
+            "Aparate profesionale de tatuat",
+            "Ace și cartușe",
+            "Pigmenți negri și colorați",
+            "Materiale de transfer",
+            "Consumabile de unică folosință",
+            "Dezinfectanți",
+            "Materiale de protecție",
+            "Post complet echipat",
+            "Modele pentru practică",
+            "Caiet cu notițele cursului",
+            "Certificate tipărite",
+            "Consultații și sprijin după curs"
+          ],
+          "certificates": {
+            "title": "Materiale de studiu și certificate",
+            "paragraphs": [
+              "Caietul conține notițe detaliate de teorie și recomandări pentru activitatea independentă.",
+              "Primești certificate nominale tipărite în română și engleză pentru absolvirea cursului profesional de autor și a masterclassului practic de tatuaj.",
+              "Poți solicita un certificat suplimentar în altă limbă. Caietul și certificatele sunt incluse."
+            ]
+          },
+          "support": {
+            "title": "Sprijin după curs",
+            "intro": "Poți cere instructorului sfaturi pe măsură ce îți dezvolți activitatea profesională.",
+            "outro": "Scopul este să ai sprijin la primii pași în activitatea independentă."
+          },
+          "help": [
+            "Alegerea primului aparat",
+            "Cumpărarea echipamentului și consumabilelor",
+            "Magazine și producători recomandați",
+            "Sfaturi despre tehnică",
+            "Feedback pe lucrări și schițe",
+            "Organizarea postului propriu",
+            "Închirierea unui cabinet sau post"
+          ],
+          "closing": {
+            "title": "Fă primul pas spre profesia de tatuator",
+            "paragraphs": [
+              "Alege programul potrivit, învață tehnicile de bază și lucrează pe modele umane cu instructorul.",
+              "Beneficiezi de format individual, program flexibil, echipament profesional și sprijin ulterior.",
+              "Scrie-mi pentru o consultație, alegerea programului și stabilirea datelor."
+            ]
+          }
+        }
       },
       "permanent": {
         "title": "Curs de machiaj permanent în Chișinău",
@@ -1072,11 +1232,11 @@
         },
         {
           "question": "Cât costă cursul de tatuaj în Chișinău?",
-          "answer": "Cursul de tatuaj la Oblivion Tattoo costă 450 €. Cursul de machiaj permanent costă tot 450 €, iar cel de piercing 300 €."
+          "answer": "Cursul de bază pentru tatuatori costă 450 €, iar cel extins costă 550 €. Cursul de machiaj permanent costă 450 €, iar cel de piercing costă 300 €."
         },
         {
           "question": "Câte zile durează cursul?",
-          "answer": "Tatuajul și machiajul permanent se studiază câte 7 zile, iar piercingul 3 zile. Fiecare curs include o zi de teorie."
+          "answer": "Cursul de bază pentru tatuatori durează 5 zile, iar cel extins durează 7 zile. Machiajul permanent se studiază în 7 zile, iar piercingul în 3. Fiecare curs începe cu o zi de teorie."
         },
         {
           "question": "Materialele sunt incluse?",
@@ -1095,6 +1255,7 @@
           "answer": "Pentru înscriere, scrie-ne pe Telegram. Spune-ne ce curs ai ales și ce date preferi, ca să stabilim programul împreună."
         }
       ]
-    }
+    },
+    "basicDuration": "5 zile"
   }
 }

@@ -18,9 +18,10 @@ const socialLinks = [
 export const ContactsSection = ({
   title,
   text,
+  bookingLabel,
   studioLinks,
   showNightSessions = true
-}: { title?: ReactNode; text?: ReactNode; studioLinks?: { contacts: StudioLink; home: StudioLink }; showNightSessions?: boolean } = {}) => {
+}: { title?: ReactNode; text?: ReactNode; bookingLabel?: string; studioLinks?: { contacts: StudioLink; home: StudioLink }; showNightSessions?: boolean } = {}) => {
   const t = useTranslations('homePage.contactsSection')
 
   return (
@@ -41,7 +42,7 @@ export const ContactsSection = ({
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {t('bookingCta')}
+                {bookingLabel ?? t('bookingCta')}
               </CtaLink>
               {studioLinks && (
                 <ul className="flex max-w-full flex-wrap items-center gap-x-6">
@@ -91,7 +92,7 @@ export const ContactsSection = ({
             <div className="grid items-baseline gap-x-4 gap-y-2 py-4 sm:grid-cols-4">
               <dt className="text-xs font-medium tracking-wider text-zinc-400 uppercase">{t('workingHours.title')}</dt>
               <dd className="grid min-w-0 gap-1 sm:col-span-3">
-                <p className="text-lg/snug font-medium tabular-nums">{t('workingHours.time')} 10:00 - 20:30</p>
+                <p className="text-lg/snug font-medium tabular-nums">{t('workingHours.time')} 10:00 - 20:00</p>
                 {showNightSessions && <p className="text-sm/relaxed text-zinc-400">{t('workingHours.text')}</p>}
               </dd>
             </div>

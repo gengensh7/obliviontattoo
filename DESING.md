@@ -85,7 +85,7 @@ the remaining sections once on scroll. Fold Text opens headings, including the
 card titles. Reduced motion shows the content immediately.
 
 The `/tattoo` price section uses a graphite React Bits Magic Bento grid. A table
-compares the four prices by size and colour. Cover-up and booking deposit cards
+compares the four prices by size and colour. Cover-up and consultation cards
 sit beside it on desktop, with both free sketch options grouped below. The main
 booking link follows the grid. Below the medium breakpoint, the cards stack and
 each size groups its two labelled prices side by side. Red pointer lighting
@@ -165,11 +165,11 @@ copy and price close to the surface. The cards turn slightly on two axes over
 keyboard focus. Reduced motion presents a static layout.
 
 The `/course` hero fills the visible viewport with a left-aligned headline,
-Telegram booking, and a link to compare the three courses. The comparison
-follows directly below. The tattoo course pairs a graphite panel with a
-black-and-white studio photograph. It spans two rows beside the
-permanent makeup and piercing courses on desktop. On tablets, the tattoo course
-spans both columns. On phones, the three courses stack in reading order. Muted
+Telegram booking, and a link to compare four programs. A large tattoo card spans both rows on the left,
+with a black-and-white photograph above the basic and extended program links.
+Each row shows its price, duration and practice schedule. Shared techniques and
+inclusions follow once. Permanent makeup and piercing stack on the right. On
+tablets the tattoo card spans both columns, and phones show one card per row. Muted
 pink Aceternity Sparkles sit behind the content on a dark burgundy background.
 As on `/permanent`, Fade Content brings the hero into focus on mount. The
 comparison, diplomas, FAQ, and contacts come into focus once on scroll. Fold Text
@@ -184,9 +184,11 @@ focus. Aceternity 3D Card Effect follows the mouse. Reduced motion keeps the
 cards still. The original photos open in the shared PhotoSwipe lightbox.
 
 The three course detail pages pair a compact heading, price, duration, and
-Telegram booking link with one photograph of the studio's work. The copy leads
-on phones. Course information, programme, FAQ, and the shared contacts follow
-on zinc surfaces with graphite dividers and small red accents. Breadcrumbs lead
+Telegram booking link with one photograph of the studio's work. The tattoo page opens with individual training benefits,
+the starting price and booking. Two program cards, training conditions, theory,
+and five- and seven-day schedules follow. Practical work,
+included equipment, certificates and graduate support lead into the FAQ and
+booking section. On phones the program cards stack. Breadcrumbs lead
 back to the catalogue. The desktop Courses label also leads to the catalogue,
 and its adjacent button opens the course links. On mobile the links expand
 inside the existing drawer.

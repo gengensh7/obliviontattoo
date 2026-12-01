@@ -26,7 +26,7 @@ export function LocationSection({ animate = false }: { animate?: boolean }) {
       title: contact('workingHours.title'),
       detail: (
         <>
-          {contact('workingHours.time')} <span className="whitespace-nowrap tabular-nums">10:00 - 20:30</span>
+          {contact('workingHours.time')} <span className="whitespace-nowrap tabular-nums">10:00 - 20:00</span>
         </>
       ),
       description: t('appointment'),

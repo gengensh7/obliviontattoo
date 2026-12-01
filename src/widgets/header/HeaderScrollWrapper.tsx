@@ -2,6 +2,7 @@
 
 import { ReactNode, useEffect, useRef, useState } from 'react'
 import GlassSurface from './GlassSurface'
+import { HeaderLinkScope } from './HeaderLink'
 
 type Props = {
   children: ReactNode
@@ -25,7 +26,9 @@ export const HeaderScrollWrapper = ({ children }: Props) => {
       <header className="group/header fixed top-0 z-50 w-full" data-scrolled={isScrolled ? '' : undefined}>
         <div className="container relative mx-auto px-4 py-2">
           <GlassSurface visible={isScrolled} />
-          <div className="relative flex items-center justify-between">{children}</div>
+          <div className="relative flex items-center justify-between">
+            <HeaderLinkScope>{children}</HeaderLinkScope>
+          </div>
         </div>
       </header>
     </>

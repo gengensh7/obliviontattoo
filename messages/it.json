@@ -72,15 +72,15 @@
     },
     "piercingPageMetadata": {
       "title": "Piercing a Chișinău — prezzi da 150 MDL | Oblivion Tattoo",
-      "description": "Piercing a Chișinău da Oblivion Tattoo. Lobo 150 MDL, narice o lingua 250 MDL, ombelico 300 MDL. Gioiello base incluso nel prezzo. Prenota online.",
+      "description": "Piercing a orecchie, naso, lingua e ombelico a Chișinău da 150 MDL. Gioiello in acciaio L316 incluso, titanio F136 o G23 con supplemento. Prenota online.",
       "openGraphTitle": "Piercing a Chișinău — prezzi da 150 MDL | Oblivion Tattoo",
-      "openGraphDescription": "Piercing a Chișinău da Oblivion Tattoo. Lobo 150 MDL, narice o lingua 250 MDL, ombelico 300 MDL. Gioiello base incluso nel prezzo. Prenota online.",
+      "openGraphDescription": "Piercing a orecchie, naso, lingua e ombelico a Chișinău da 150 MDL. Gioiello in acciaio L316 incluso, titanio F136 o G23 con supplemento. Prenota online.",
       "twitterTitle": "Piercing a Chișinău | Studio Oblivion Tattoo",
-      "twitterDescription": "Piercing a Chișinău da Oblivion Tattoo. Lobo 150 MDL, narice o lingua 250 MDL, ombelico 300 MDL. Gioiello base incluso nel prezzo. Prenota online."
+      "twitterDescription": "Piercing a orecchie, naso, lingua e ombelico a Chișinău da 150 MDL. Gioiello in acciaio L316 incluso, titanio F136 o G23 con supplemento. Prenota online."
     },
     "tattooCourse": {
       "title": "Corso per tatuatori a Chișinău | Oblivion Tattoo",
-      "description": "Impara a tatuare a Chișinău con 450 €. Un giorno di teoria e sei di pratica su modelli. Contorni, sfumature, riempimento e colore. Attrezzatura inclusa."
+      "description": "Corsi individuali di tatuaggio a Chișinău. Scegli il corso base di 5 giorni a 450 € o il corso esteso di 7 giorni a 550 €. Pratica su modelli, attrezzatura e diploma."
     },
     "permanentCourse": {
       "title": "Corso di trucco permanente a Chișinău | Oblivion Tattoo",
@@ -92,11 +92,11 @@
     },
     "coursePageMetadata": {
       "title": "Corsi di tatuaggio e trucco permanente a Chișinău | Oblivion Tattoo",
-      "description": "A Chișinău, tatuaggio e trucco permanente durano 7 giorni e costano 450 € a corso. Piercing: 3 giorni, 300 €. Pratica su modelli e materiali inclusi.",
+      "description": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 7 giorni (450 €) e piercing in 3 giorni (300 €), con pratica su modelli.",
       "openGraphTitle": "Corsi per tatuatori e specialisti di trucco permanente | Oblivion Tattoo Academy",
-      "openGraphDescription": "A Chișinău, tatuaggio e trucco permanente durano 7 giorni e costano 450 € a corso. Piercing: 3 giorni, 300 €. Pratica su modelli e materiali inclusi.",
+      "openGraphDescription": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 7 giorni (450 €) e piercing in 3 giorni (300 €), con pratica su modelli.",
       "twitterTitle": "Corsi di tatuaggio e trucco permanente a Chișinău | Oblivion Tattoo",
-      "twitterDescription": "A Chișinău, tatuaggio e trucco permanente durano 7 giorni e costano 450 € a corso. Piercing: 3 giorni, 300 €. Pratica su modelli e materiali inclusi."
+      "twitterDescription": "Corsi di tatuaggio a Chișinău di 5 giorni (450 €) o 7 giorni (550 €). Trucco permanente in 7 giorni (450 €) e piercing in 3 giorni (300 €), con pratica su modelli."
     },
     "galleryPageMetadata": {
       "pageLabel": "Pagina {page}",
@@ -168,7 +168,7 @@
       "close": "Chiudi menu",
       "language": "Scegli la lingua",
       "home": "Home",
-      "workingHours": "Tutti i giorni dalle 10:00 alle 20:30"
+      "workingHours": "Tutti i giorni dalle 10:00 alle 20:00"
     },
     "heroSection": {
       "cards": {
@@ -198,7 +198,7 @@
     "ourServicesSection": {
       "mainTitle": "Oblivion Tattoo, studio di tatuaggi a Chișinău",
       "title": "Servizi e corsi in studio",
-      "description": "In via Tighina 65 realizziamo tatuaggi, piercing e trucco permanente. Guarda i nostri lavori e prenota una visita per telefono o su Telegram.",
+      "description": "In via Tighina 65 realizziamo tatuaggi, piercing e trucco permanente. Guarda i nostri lavori e prenota una visita per telefono o tramite Telegram, Viber, WhatsApp, Instagram o Facebook.",
       "cards": [
         {
           "title": "Tatuaggi",
@@ -466,10 +466,10 @@
         "price": "da 600 lei",
         "description": "Correggiamo tatuaggi sbiaditi o non riusciti. Valutiamo da foto e in consulenza."
       },
-      "deposit": {
-        "title": "Acconto obbligatorio alla prenotazione",
-        "price": "300 lei",
-        "description": "Conferma la prenotazione ed è incluso nel prezzo del tatuaggio. Non è rimborsabile in caso di cancellazione."
+      "studioConsultation": {
+        "title": "Consulenza online",
+        "price": "Gratuita",
+        "description": "La consulenza di persona in studio costa 200 lei. Se fai il tatuaggio da noi, l’importo verrà scalato dal prezzo del tatuaggio."
       },
       "sketches": {
         "title": "Bozzetti",
@@ -492,12 +492,12 @@
           "description": "Scrivi al tatuatore su Telegram, invia immagini di riferimento o descrivi il tatuaggio che desideri."
         },
         "consultation": {
-          "title": "Consulenza gratuita",
+          "title": "Consulenza online gratuita",
           "description": "Concorda dimensioni, posizione, bozzetto e costo del tatuaggio."
         },
         "booking": {
-          "title": "Conferma la prenotazione",
-          "description": "Scegli una data e versa un acconto di 300 lei, incluso nel prezzo del tatuaggio. In caso di annullamento, l’acconto non è rimborsabile."
+          "title": "Prenota online",
+          "description": "La prenotazione è gratuita. Concorda data e orario della seduta con il tatuatore su Telegram."
         }
       },
       "panels": {
@@ -522,14 +522,12 @@
           ]
         },
         "booking": {
-          "title": "Come confermare la prenotazione",
-          "intro": "Un acconto di <amount>300 lei</amount> riserva la data scelta.",
+          "title": "Come prenotare online",
+          "intro": "Puoi prenotare direttamente su Telegram.",
           "items": [
-            "Scegli la data con il tatuatore.",
-            "Versa l’acconto per confermare la prenotazione.",
-            "L’acconto viene scalato dal prezzo totale del tatuaggio."
-          ],
-          "note": "In caso di annullamento, l’acconto non è rimborsabile."
+            "Scrivi al tatuatore per indicare quando puoi venire.",
+            "Concorda la data e l’orario della seduta."
+          ]
         }
       },
       "telegram": "Scrivici su Telegram"
@@ -640,7 +638,7 @@
         },
         "jewelry": {
           "title": "Scelta del gioiello",
-          "text": "Il piercer ti aiuta a scegliere forma e misura in base alla zona. Segnala eventuali reazioni avute al contatto con i metalli."
+          "text": "Il prezzo del piercing include un gioiello in acciaio chirurgico L316. Se preferisci il titanio, sono disponibili gioielli F136 e G23 con un supplemento."
         }
       },
       "booking": {
@@ -877,11 +875,21 @@
     "contactTitle": "Contatti per le iscrizioni",
     "types": {
       "tattoo": {
-        "title": "Corso di tatuaggio",
-        "summary": "Linee, sfumature e campiture in nero e a colori con la guida di un tatuatore.",
-        "theory": "Pelle, igiene, scelta di aghi e cartucce",
-        "text": "Studi la pelle, l’igiene e la scelta di aghi e cartucce. Con la guida di un tatuatore ti eserciti su modelli per tracciare linee, sfumare e realizzare campiture in nero e a colori.",
+        "title": "Corso base per tatuatori",
+        "label": "Corso base",
+        "summary": "Impara da zero le tecniche fondamentali del tatuaggio con un corso individuale intensivo.",
+        "schedule": "1 giorno di teoria e 4 giorni di pratica su modelli dal vivo",
+        "techniques": "Contorni, riempimento, sfumature, whip shading e colore",
+        "materials": "Attrezzatura, materiali di consumo e pratica su modelli inclusi",
+        "support": "Diploma e supporto dopo il corso",
         "link": "I tatuaggi dello studio"
+      },
+      "tattooExtended": {
+        "title": "Corso esteso per tatuatori",
+        "label": "Corso esteso",
+        "summary": "Approfondisci le tecniche e consolida le tue abilità con più tempo per la pratica individuale.",
+        "schedule": "1 giorno di teoria e 6 giorni di pratica su modelli dal vivo",
+        "extraPractice": "Pratica aggiuntiva sulle tecniche che trovi più difficili"
       },
       "permanent": {
         "title": "Corso di trucco permanente",
@@ -912,47 +920,199 @@
       "tattoo": {
         "title": "Corso per tatuatori a Chișinău",
         "menu": "Corso per tatuatori",
-        "lead": "Impara a lavorare con linee, ombre e colore. Dopo la teoria farai pratica su modelli con la guida di un tatuatore di Oblivion Tattoo.",
-        "audience": "Il corso è pensato per chi vuole imparare a tatuare da zero. Prima studi le caratteristiche della pelle e la scelta degli strumenti, poi metti in pratica le tecniche di tatuaggio.",
+        "lead": "Impara a tatuare da zero con lezioni individuali e pratica su modelli dal vivo. Acquisisci le tecniche di base, realizza i primi lavori per il portfolio e preparati a iniziare il tuo percorso professionale.",
         "imageAlt": "Tatuaggio in bianco e nero con una katana sull’avambraccio",
-        "contactTitle": "Iscriviti al corso per tatuatori",
         "faqTitle": "Domande sul corso per tatuatori",
-        "program": [
-          {
-            "title": "Pelle, igiene e strumenti",
-            "text": "Studia le caratteristiche della pelle, le basi dell’igiene e la scelta di aghi e cartucce."
-          },
-          {
-            "title": "Contorno e sfumature",
-            "text": "Esercitati a tracciare i contorni e a creare sfumature su modelli con la guida di un tatuatore."
-          },
-          {
-            "title": "Riempimento uniforme e colore",
-            "text": "Durante la pratica impari a riempire le aree del disegno con un tono uniforme e a lavorare con il colore."
-          }
-        ],
         "faq": [
           {
-            "question": "Posso iniziare senza esperienza con i tatuaggi?",
-            "answer": "Sì. Il corso inizia con le basi dell’igiene, le caratteristiche della pelle e la scelta degli strumenti."
+            "question": "Quanto costa il corso di tatuaggio a Chișinău?",
+            "answer": "Il corso base costa 450 € per 5 giorni e quello esteso 550 € per 7 giorni. I requisiti professionali dipendono dal paese e possono includere corsi di igiene o autorizzazioni aggiuntive."
           },
           {
-            "question": "Quali tecniche eserciterò su modelli?",
-            "answer": "Con la guida del tatuatore, farai pratica con contorni, sfumature, riempimento uniforme e colore."
+            "question": "Posso lavorare in autonomia subito dopo il corso?",
+            "answer": "Il corso dà conoscenze di base e una prima esperienza pratica. Per sviluppare tecnica e sicurezza servono pratica regolare e rispetto dei requisiti professionali. Il docente resta disponibile per feedback."
           },
           {
-            "question": "Devo acquistare una macchinetta, aghi o cartucce?",
-            "answer": "Lo studio fornisce l’attrezzatura e i materiali di consumo per la durata del corso."
-          },
-          {
-            "question": "Un tatuatore mi seguirà durante le esercitazioni?",
-            "answer": "Sì. Le esercitazioni si svolgono su modelli con la guida di un tatuatore."
-          },
-          {
-            "question": "Quale documento rilascia lo studio?",
-            "answer": "Riceverai un diploma di fine corso di Oblivion Tattoo, redatto in rumeno e in inglese."
+            "question": "Posso chiedere aiuto dopo il corso?",
+            "answer": "Sì. Puoi chiedere consigli su attrezzatura, materiali, tecnica e postazione o inviare fotografie di lavori e disegni per un parere."
           }
-        ]
+        ],
+        "guide": {
+          "benefits": [
+            "Due programmi: 5 o 7 giorni",
+            "Lezioni individuali e orari flessibili",
+            "Pratica su modelli dal vivo",
+            "Materiali e attrezzatura inclusi",
+            "Manuale del corso e certificati",
+            "Supporto dopo il corso"
+          ],
+          "from": "Il corso parte da {price}.",
+          "book": "Iscriviti al corso",
+          "programs": "Programmi di formazione",
+          "language": "Il calendario è individuale. Le lezioni si tengono in russo.",
+          "day": "Giorno {day}",
+          "format": {
+            "title": "Come si svolge il corso",
+            "paragraphs": [
+              "Sei l’unico allievo. Il docente adatta le lezioni alla tua esperienza e al tuo ritmo. Dopo una giornata dedicata alla teoria, lavori su modelli dal vivo con la sua guida.",
+              "Riserviamo una giornata intera a ogni lezione per permetterti di completare il tatuaggio. La pratica dura in media da 3 a 6 ore, secondo dimensioni, complessità del disegno e ritmo di lavoro.",
+              "Giorni e orari si concordano individualmente. Puoi distanziare le lezioni per conciliarle con lavoro o studio. Le lezioni si tengono in russo."
+            ]
+          },
+          "audience": {
+            "title": "A chi è rivolto",
+            "paragraphs": [
+              "Il corso è adatto sia a chi non ha mai impugnato una macchinetta sia ai tatuatori alle prime armi. Chi parte da zero affronta gradualmente teoria e tecniche fondamentali.",
+              "Se hai esperienza, puoi lavorare su disegni dettagliati, geometrie, bracciali, zone difficili e combinazioni di tecniche. Tutti seguono la teoria in sequenza per colmare eventuali lacune e acquisire buone abitudini professionali."
+            ]
+          },
+          "theory": {
+            "title": "La teoria del corso",
+            "intro": "La prima giornata è dedicata alle conoscenze necessarie per tatuare in modo sicuro e professionale.",
+            "outro": "Ricevi un manuale con gli appunti del corso da consultare quando lavori in autonomia."
+          },
+          "topics": [
+            "Struttura della pelle e inserimento del pigmento",
+            "Igiene, disinfezione e sterilizzazione",
+            "Norme igieniche e sicurezza",
+            "Controindicazioni",
+            "Possibili complicazioni e cause",
+            "Preparazione della postazione",
+            "Materiali monouso e protezioni barriera",
+            "Tipi di macchinette e regolazioni",
+            "Aghi, cartucce e utilizzi",
+            "Pigmenti e colore",
+            "Consulenza al cliente e approvazione del disegno",
+            "Calcolo del prezzo",
+            "Scelta del disegno in base all’anatomia",
+            "Preparazione e trasferimento dello stencil",
+            "Posizione della mano e tecnica",
+            "Contorni, riempimento, ombre e whip shading",
+            "Cura e guarigione",
+            "Gestione di domande e reclami",
+            "Conclusione e fotografia per il portfolio",
+            "Documentazione e condizioni per lavorare in autonomia"
+          ],
+          "basic": {
+            "title": "Programma base — 5 giorni",
+            "intro": "Un percorso intensivo per apprendere le tecniche fondamentali in un periodo più breve.",
+            "outro": "Concludi con l’esperienza di quattro tatuaggi su modelli dal vivo e i primi lavori per il portfolio."
+          },
+          "basicDays": [
+            {
+              "title": "Teoria",
+              "text": "Attrezzatura, materiali, igiene, controindicazioni, clienti, postazione, tecniche e cura del tatuaggio."
+            },
+            {
+              "title": "Contorno e nero pieno",
+              "text": "Esercita linee, posizione della mano, controllo della profondità e riempimento uniforme."
+            },
+            {
+              "title": "Contorni, riempimento e ombre",
+              "text": "Consolida le tecniche e aggiungi volume e passaggi graduali combinandoli in un unico lavoro."
+            },
+            {
+              "title": "Contorni e whip shading",
+              "text": "Lavora su linee, ombre strutturate e gradienti."
+            },
+            {
+              "title": "Tatuaggio a colori",
+              "text": "Scegli e abbina i pigmenti, esercita il riempimento pieno e scopri le particolarità del colore sulla pelle."
+            }
+          ],
+          "extended": {
+            "title": "Programma esteso — 7 giorni",
+            "intro": "Apprendi le tecniche di base con più tempo per affrontare difficoltà individuali, consolidare le abilità e correggere errori tecnici.",
+            "outro": "Lavori a sei tatuaggi su modelli dal vivo e realizzi i primi pezzi per il tuo portfolio professionale."
+          },
+          "extendedDays": [
+            {
+              "title": "Teoria",
+              "text": "Studia attrezzatura, materiali, igiene, controindicazioni, rapporto con il cliente, postazione, tecniche e guarigione."
+            },
+            {
+              "title": "Contorni e riempimento pieno",
+              "text": "Sul primo modello il docente esegue la prima metà spiegando i passaggi. Tu completi la seconda metà sotto la sua guida."
+            },
+            {
+              "title": "Ombreggiatura",
+              "text": "Crea volume, transizioni morbide e gradienti variando densità e contrasto."
+            },
+            {
+              "title": "Whip shading e linee sottili",
+              "text": "Lavora su ombre strutturate, contorni sottili e piccoli dettagli."
+            },
+            {
+              "title": "Pratica individuale",
+              "text": "Il disegno si sceglie in base alle lezioni precedenti per riprendere le tecniche che richiedono spiegazioni o esercizio."
+            },
+            {
+              "title": "Consolidamento e pratica individuale",
+              "text": "In base ai progressi affronti geometrie, dettagli, zone difficili o più tecniche insieme. Colmi le lacune e acquisisci sicurezza nel lavoro autonomo."
+            },
+            {
+              "title": "Tatuaggio a colori",
+              "text": "Scegli e abbina le tonalità, esercitando riempimento pieno e transizioni di colore."
+            }
+          ],
+          "practice": {
+            "title": "Pratica su modelli dal vivo",
+            "paragraphs": [
+              "Tutte le lezioni pratiche si svolgono su pelle reale sotto supervisione. Inizi subito a comunicare con i clienti.",
+              "Prepari la postazione e la pelle, trasferisci il disegno, tatui, concludi e fotografi il lavoro e spieghi la cura al cliente.",
+              "I modelli sono forniti e inclusi. Puoi portare una persona che conosci per seguire la guarigione e valutare il risultato. Dimensioni e difficoltà del disegno si adattano alle tue capacità."
+            ]
+          },
+          "included": {
+            "title": "Cosa comprende il prezzo",
+            "intro": "Non devi acquistare macchinetta, attrezzatura o materiali prima del corso.",
+            "outro": "Non ci sono supplementi per attrezzatura, consumabili o modelli. Puoi portare la tua attrezzatura: il docente ti aiuterà a regolarla e a usarla in futuro."
+          },
+          "supplies": [
+            "Macchinette professionali",
+            "Aghi e cartucce",
+            "Pigmenti neri e colorati",
+            "Materiali per stencil",
+            "Consumabili monouso",
+            "Disinfettanti",
+            "Protezioni barriera",
+            "Postazione completamente attrezzata",
+            "Modelli per le esercitazioni",
+            "Manuale con gli appunti",
+            "Certificati stampati",
+            "Consulenza e supporto dopo il corso"
+          ],
+          "certificates": {
+            "title": "Materiali didattici e certificati",
+            "paragraphs": [
+              "Il manuale contiene appunti dettagliati di teoria e consigli per il lavoro autonomo.",
+              "Ricevi certificati nominativi stampati in rumeno e inglese per il completamento del corso professionale ideato dal docente e della masterclass pratica di tatuaggio.",
+              "Su richiesta è disponibile un certificato aggiuntivo in un’altra lingua. Manuale e certificati sono inclusi."
+            ]
+          },
+          "support": {
+            "title": "Supporto dopo il corso",
+            "intro": "Il docente resta disponibile per consulenze lungo il tuo percorso professionale.",
+            "outro": "L’obiettivo è aiutarti a muovere i primi passi nel lavoro autonomo."
+          },
+          "help": [
+            "Scelta della prima macchinetta",
+            "Acquisto di attrezzatura e materiali",
+            "Negozi e produttori consigliati",
+            "Consulenza sulle tecniche",
+            "Feedback su lavori e disegni",
+            "Organizzazione della postazione",
+            "Affitto di stanze e postazioni"
+          ],
+          "closing": {
+            "title": "Muovi il primo passo verso la professione di tatuatore",
+            "paragraphs": [
+              "Scegli il percorso, impara le tecniche fondamentali e lavora su modelli dal vivo con il docente.",
+              "Lezioni individuali, calendario flessibile, attrezzatura professionale e supporto dopo il corso.",
+              "Contattami per una consulenza, per scegliere il programma e concordare le date."
+            ]
+          }
+        }
       },
       "permanent": {
         "title": "Corso di trucco permanente a Chișinău",
@@ -1072,11 +1232,11 @@
         },
         {
           "question": "Quanto costa il corso di tatuaggio a Chișinău?",
-          "answer": "Il corso di tatuaggio da Oblivion Tattoo costa 450 €. Il corso separato di trucco permanente costa 450 € e quello di piercing 300 €."
+          "answer": "Il corso base per tatuatori costa 450 € e il corso esteso costa 550 €. Il corso di trucco permanente costa 450 € e quello di piercing costa 300 €."
         },
         {
           "question": "Quanti giorni dura il corso?",
-          "answer": "Tatuaggio e trucco permanente durano 7 giorni ciascuno. Il piercing dura 3 giorni. Ogni corso comprende un giorno di teoria."
+          "answer": "Il corso base per tatuatori dura 5 giorni e il corso esteso ne dura 7. Il trucco permanente si studia in 7 giorni e il piercing in 3. Ogni corso inizia con un giorno di teoria."
         },
         {
           "question": "I materiali sono inclusi?",
@@ -1095,6 +1255,7 @@
           "answer": "Per iscriverti, scrivici su Telegram indicando il corso scelto e le date che preferisci. Concorderemo insieme il calendario."
         }
       ]
-    }
+    },
+    "basicDuration": "5 giorni"
   }
 }

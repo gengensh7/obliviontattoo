@@ -49,18 +49,27 @@ export async function CourseHero({ course, locale }: CourseSectionProps) {
               {t(`${detail}.title`)}
             </h1>
             <p className="text-lg/relaxed text-zinc-300 lg:w-11/12">{t(`${detail}.lead`)}</p>
-            <dl className="flex w-full flex-wrap gap-x-10 gap-y-3 border-y border-zinc-800 py-4 lg:w-11/12">
-              <div className="grid gap-0.5">
-                <dt className="text-sm text-zinc-400">{t('details.duration')}</dt>
-                <dd className="text-xl font-semibold text-white tabular-nums">{t(course.duration)}</dd>
-              </div>
-              <div className="grid gap-0.5">
-                <dt className="text-sm text-zinc-400">{t('details.price')}</dt>
-                <dd className="text-xl font-semibold text-white tabular-nums">{t('fee', { price: course.price })}</dd>
-              </div>
-            </dl>
+            {course.key === 'tattoo' ? (
+              <>
+                <ul className="grid list-disc gap-x-8 gap-y-2 ps-5 text-sm/relaxed text-zinc-200 marker:text-brand-red sm:grid-cols-2">
+                  {(t.raw('details.tattoo.guide.benefits') as string[]).map(item => <li key={item}>{item}</li>)}
+                </ul>
+                <p className="text-xl font-semibold text-white">{t('details.tattoo.guide.from', { price: t('fee', { price: course.programs[0].price }) })}</p>
+              </>
+            ) : (
+              <dl className="flex w-full flex-wrap gap-x-10 gap-y-3 border-y border-zinc-800 py-4 lg:w-11/12">
+                <div className="grid gap-0.5">
+                  <dt className="text-sm text-zinc-400">{t('details.duration')}</dt>
+                  <dd className="text-xl font-semibold text-white tabular-nums">{t(course.programs[0].duration)}</dd>
+                </div>
+                <div className="grid gap-0.5">
+                  <dt className="text-sm text-zinc-400">{t('details.price')}</dt>
+                  <dd className="text-xl font-semibold text-white tabular-nums">{t('fee', { price: course.programs[0].price })}</dd>
+                </div>
+              </dl>
+            )}
             <CtaLink href={CONTACT_TELEGRAM} data-gtm="telegram" data-gtm-course={course.tracking} target="_blank" rel="noopener noreferrer">
-              {t('cta')}
+              {t(course.key === 'tattoo' ? 'details.tattoo.guide.book' : 'cta')}
             </CtaLink>
           </div>
 
@@ -80,10 +89,10 @@ export async function CourseHero({ course, locale }: CourseSectionProps) {
   )
 }
 
-export async function CourseOverview({ course, locale }: CourseSectionProps) {
+export async function CourseOverview({ course, locale }: CourseSectionProps & { course: Exclude<Course, { key: 'tattoo' }> }) {
   const t = await getTranslations({ locale, namespace: 'coursesPage' })
   const facts = [
-    { title: t('details.format'), text: t(course.schedule) },
+    { title: t('details.format'), text: t(course.programs[0].schedule) },
     { title: t('details.included'), text: t(course.supplies) },
     { title: t('details.diploma'), text: t('certificateSection.certificates.description') }
   ]
@@ -130,9 +139,7 @@ export function CourseProgram({ title, items }: { title: string; items: ContentR
 }
 
 export async function CourseStructuredData({ course, locale }: CourseSectionProps) {
-  const t = await getTranslations({ locale, namespace: 'coursesPage' })
-  const detail = `details.${course.key}` as const
-  const structuredData = buildCoursePageJsonLd(locale, course, t(`${detail}.title`), t(`${detail}.lead`), t('details.catalog'), t(`${detail}.menu`))
+  const structuredData = await buildCoursePageJsonLd(locale, course)
 
   return (
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
